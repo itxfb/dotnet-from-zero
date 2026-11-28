@@ -1,0 +1,18 @@
+{
+  "title": "Local Vector Store in Python: Stop Re-Embedding Your Repo",
+  "description": "Stop re-embedding your repo on every search 🗄️\n\n✅ Open a local Chroma store with PersistentClient\n✅ Upsert each chunk with an ID\n✅ Query it with plain words and print the match\n\nDay 4 of Code Search RAG. Next up: Day 5, Answer Questions from Your Codebase.\nFollow for a new short every day.\n\n#shorts #python #rag #vectordatabase #chromadb #coding #ai #programming",
+  "tags": [
+    "local vector store python",
+    "chromadb tutorial",
+    "chroma persistent client",
+    "vector database for beginners",
+    "index code for rag",
+    "rag for beginners",
+    "code search rag",
+    "semantic code search",
+    "chromadb upsert query",
+    "embeddings vector store",
+    "python vector database"
+  ],
+  "comment": "Chroma or SQLite: which would you index with? Tell me in a word! Extra tip: PersistentClient saves to the path you give it, so the index is still there next run."
+}

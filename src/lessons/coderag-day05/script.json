@@ -1,0 +1,35 @@
+{
+  "id": "coderag-day05",
+  "series": "CODE SEARCH RAG",
+  "day": 5,
+  "title": "Answer Questions from Your Codebase",
+  "next": {
+    "day": 6,
+    "title": "Add Keyword Search for Hybrid Results"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 95},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T"},
+  "keywords": {"Retrieve": "dotnet", "Ask": "api", "Run": "csharp"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop guessing what your code does.", "cues": {"hookW": "guessing"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "re", "text": "Retrieve the best chunk.", "cues": {"reW": "Retrieve"}},
+      {"id": "pr", "text": "Put it in the prompt.", "cues": {"prW": "prompt"}},
+      {"id": "as", "text": "Ask the model.", "cues": {"asW": "Ask"}},
+      {"id": "rn", "text": "Run it.", "cues": {"rnW": "Run"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Retrieve first, then ask.", "cues": {"tkW": "Retrieve first"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Claude or GPT: which would you ask first? Comment below!", "cues": {"qW": "Claude"}},
+      {"id": "bye", "text": "Follow for Day 6: Add Keyword Search for Hybrid Results!", "cues": {"end": "Follow", "plug": "Add Keyword"}}
+    ]}
+  ]
+}

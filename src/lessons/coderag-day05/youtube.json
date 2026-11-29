@@ -1,0 +1,18 @@
+{
+  "title": "RAG Python Tutorial: Ask Questions About Your Own Code",
+  "description": "Stop guessing what your code does 🔎\n\n✅ Retrieve the best code chunk from Chroma\n✅ Put it in the prompt with your question\n✅ Ask Claude and print the answer\n\nDay 5 of Code Search RAG. Next up: Day 6, Add Keyword Search for Hybrid Results.\nFollow for a new short every day.\n\n#shorts #rag #python #coding #ai #llm #aitools #programming",
+  "tags": [
+    "rag python tutorial",
+    "ask questions about your codebase",
+    "chat with your code",
+    "rag for beginners",
+    "chromadb query python",
+    "anthropic python sdk",
+    "claude api python example",
+    "code search rag",
+    "retrieval augmented generation",
+    "answer questions from code with ai",
+    "semantic code search"
+  ],
+  "comment": "Claude or GPT: which would you ask first? Tell me in a word! Extra tip: n_results=1 sends only the best chunk, so raise it to give the model more code to answer from."
+}

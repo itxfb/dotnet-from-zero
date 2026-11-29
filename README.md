@@ -169,6 +169,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `coderag-day02` | Search Your Docs with Cosine Similarity | 26.0 s |
 | `coderag-day03` | Split Code into Chunks by Function | 23.2 s |
 | `coderag-day04` | Index Your Repo in a Local Vector Store | 24.4 s |
+| `coderag-day05` | Answer Questions from Your Codebase | 22.7 s |
 
 ## Make the next lesson (Day 4)
 

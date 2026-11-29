@@ -170,6 +170,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `coderag-day03` | Split Code into Chunks by Function | 23.2 s |
 | `coderag-day04` | Index Your Repo in a Local Vector Store | 24.4 s |
 | `coderag-day05` | Answer Questions from Your Codebase | 22.7 s |
+| `coderag-day06` | Add Keyword Search for Hybrid Results | 25.1 s |
 
 ## Make the next lesson (Day 4)
 

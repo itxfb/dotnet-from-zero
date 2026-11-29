@@ -1,0 +1,35 @@
+{
+  "id": "coderag-day06",
+  "series": "CODE SEARCH RAG",
+  "day": 6,
+  "title": "Add Keyword Search for Hybrid Results",
+  "next": {
+    "day": 7,
+    "title": "Rerank Results to Fix Bad Matches"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 96},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T"},
+  "keywords": {"Vector": "dotnet", "Keyword": "api", "Run": "csharp"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Vector search misses exact function names.", "cues": {"hookW": "misses"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "ve", "text": "Vector search finds meaning.", "cues": {"veW": "Vector"}},
+      {"id": "kw", "text": "Keyword search finds exact names.", "cues": {"kwW": "Keyword"}},
+      {"id": "fu", "text": "Fuse both rankings.", "cues": {"fuW": "Fuse"}},
+      {"id": "rn", "text": "Run it.", "cues": {"rnW": "Run"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Meaning plus keywords beats either alone.", "cues": {"tkW": "Meaning"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Vector or keyword: which fails you more? Comment below!", "cues": {"qW": "Vector"}},
+      {"id": "bye", "text": "Follow for Day 7: Rerank Results to Fix Bad Matches!", "cues": {"end": "Follow", "plug": "Rerank"}}
+    ]}
+  ]
+}

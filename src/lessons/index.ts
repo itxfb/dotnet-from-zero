@@ -169,6 +169,8 @@ import {CoderagDay04} from './coderag-day04/CoderagDay04';
 import coderagDay04Timeline from './coderag-day04/timeline.json';
 import {CoderagDay05} from './coderag-day05/CoderagDay05';
 import coderagDay05Timeline from './coderag-day05/timeline.json';
+import {CoderagDay06} from './coderag-day06/CoderagDay06';
+import coderagDay06Timeline from './coderag-day06/timeline.json';
 import {HarnessDay01} from './harness-day01/HarnessDay01';
 import harnessDay01Timeline from './harness-day01/timeline.json';
 import {HarnessDay02} from './harness-day02/HarnessDay02';
@@ -296,6 +298,7 @@ export const LESSONS: Lesson[] = [
   lesson('coderag-day03', coderagDay03Timeline, CoderagDay03),
   lesson('coderag-day04', coderagDay04Timeline, CoderagDay04),
   lesson('coderag-day05', coderagDay05Timeline, CoderagDay05),
+  lesson('coderag-day06', coderagDay06Timeline, CoderagDay06),
 ];
 
 export const lessonVideo = (l: Lesson): React.FC => {

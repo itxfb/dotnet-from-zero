@@ -1,0 +1,18 @@
+{
+  "title": "Hybrid Search in Python: Find Exact Function Names",
+  "description": "Vector search can miss exact function names 🔎\n\n✅ Run vector search with Chroma\n✅ Add BM25 keyword search with rank_bm25\n✅ Fuse both rankings into one result\n\nDay 6 of Code Search RAG. Next up: Day 7, Rerank Results to Fix Bad Matches.\nFollow for a new short every day.\n\n#shorts #rag #python #llm #ai #aitools #programming #coding",
+  "tags": [
+    "hybrid search python",
+    "bm25 python example",
+    "rank_bm25 tutorial",
+    "keyword search vs vector search",
+    "reciprocal rank fusion",
+    "rag for beginners",
+    "chromadb python tutorial",
+    "code search rag",
+    "hybrid search rag",
+    "semantic code search",
+    "improve rag retrieval"
+  ],
+  "comment": "Vector or keyword: which fails you more? Tell me in a word! Extra tip: the fuse line adds 1/(60+rank) for each list, so a chunk ranked high in both lists wins."
+}

@@ -1486,5 +1486,20 @@
     },
     "playlist": "UExTSjVjVDR6WnpHWS4wOTA3OTZBNzVEMTUzOTMy",
     "comment": "UgxIVxjWC3rKPY4esEd4AaABAg"
+  },
+  "localai-day-all": {
+    "videoId": "ri5u8EhRqgI",
+    "date": "2026-11-29",
+    "channel": "Adventure of Career",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false
+    },
+    "playlist": "UExTVkcwU3B5Vzd2RS40NzZCMERDMjVEN0RFRThB",
+    "comment": "UgyUWmoWtBahi02spY94AaABAg"
   }
 }

@@ -1,0 +1,18 @@
+{
+  "title": "Rerank Search Results: Fix Your Wrong Top Match",
+  "description": "Your top search result is wrong. A reranker fixes it in 4 lines of Python.\n\n✅ Score each candidate with a cross-encoder reranker\n✅ Keep the best match, not just the first one\n✅ Copy the code and run it yourself\n\nDay 7 of Code Search RAG. Next: Day 8, Keep Your Index Fresh on Every Commit.\n\nFollow for a new short every day!\n\n#shorts #rag #python #coding #ai #programming #aitools",
+  "tags": [
+    "rerank search results",
+    "reranker python",
+    "cross encoder reranking",
+    "sentence transformers crossencoder",
+    "rag reranking tutorial",
+    "fix bad search results",
+    "code search rag",
+    "improve rag accuracy",
+    "semantic search python",
+    "rag for beginners",
+    "ms-marco-MiniLM reranker"
+  ],
+  "comment": "Rerank or bigger top K: which would you try first? Tell me in the comments! Tip: rerank only the top 20 or so candidates from your vector search, since scoring every chunk with a reranker is slow."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "coderag-day07",
+  "series": "CODE SEARCH RAG",
+  "day": 7,
+  "title": "Rerank Results to Fix Bad Matches",
+  "next": {
+    "day": 8,
+    "title": "Keep Your Index Fresh on Every Commit"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 97},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T"},
+  "keywords": {"Rerank": "dotnet", "Score": "api", "Run": "csharp"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Your top search result is wrong.", "cues": {"hookW": "wrong"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "ce", "text": "A reranker reads query and chunk together.", "cues": {"ceW": "reranker"}},
+      {"id": "sc", "text": "Score every candidate.", "cues": {"scW": "Score"}},
+      {"id": "bs", "text": "Keep the best one.", "cues": {"bsW": "best"}},
+      {"id": "rn", "text": "Run it.", "cues": {"rnW": "Run"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Search wide, then rerank narrow.", "cues": {"tkW": "Search"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Rerank or bigger top K: which first? Comment below!", "cues": {"qW": "Rerank"}},
+      {"id": "bye", "text": "Follow for Day 8: Keep Your Index Fresh on Every Commit!", "cues": {"end": "Follow", "plug": "Keep"}}
+    ]}
+  ]
+}

@@ -1531,5 +1531,20 @@
     },
     "playlist": "UExTSjVjVDR6WnpHWS41MzJCQjBCNDIyRkJDN0VD",
     "comment": "UgyILTyvhHbrYxrEBSB4AaABAg"
+  },
+  "coderag-day08": {
+    "videoId": "_2OUNhl2RYU",
+    "date": "2026-12-02",
+    "channel": "Adventure of Career",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false
+    },
+    "playlist": "UExTSjVjVDR6WnpHWS5DQUNERDQ2NkIzRUQxNTY1",
+    "comment": "UgxjCTOoW4_FtO_juyh4AaABAg"
   }
 }

@@ -172,6 +172,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `coderag-day05` | Answer Questions from Your Codebase | 22.7 s |
 | `coderag-day06` | Add Keyword Search for Hybrid Results | 25.1 s |
 | `coderag-day07` | Rerank Results to Fix Bad Matches | 23.5 s |
+| `coderag-day08` | Keep Your Index Fresh on Every Commit | 22.8 s |
 
 ## Make the next lesson (Day 4)
 

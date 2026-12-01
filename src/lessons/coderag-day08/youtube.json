@@ -1,0 +1,18 @@
+{
+  "title": "Keep Your RAG Index Fresh: Re-Index Only Changed Files",
+  "description": "Your search index goes stale after every commit. Fix it in 9 lines of Python.\n\n✅ Ask git which files changed\n✅ Upsert only those files into your Chroma index\n✅ Call the script from a git post-commit hook\n\nDay 8 of Code Search RAG. Next: Day 9, Serve Code Search to Agents over MCP.\n\nFollow for a new short every day!\n\n#shorts #rag #python #coding #programming #ai #aitools",
+  "tags": [
+    "keep rag index fresh",
+    "update vector index on commit",
+    "incremental indexing python",
+    "chromadb upsert",
+    "git diff changed files python",
+    "git post-commit hook",
+    "re-index only changed files",
+    "code search rag",
+    "rag for beginners",
+    "chromadb tutorial",
+    "semantic code search python"
+  ],
+  "comment": "Full reindex or changed files only: which would you pick first? Tell me in the comments! Tip: git diff with HEAD~1 HEAD lists only the files from your last commit, so the script stays fast."
+}

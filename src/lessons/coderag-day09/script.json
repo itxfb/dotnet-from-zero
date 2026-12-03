@@ -1,0 +1,34 @@
+{
+  "id": "coderag-day09",
+  "series": "CODE SEARCH RAG",
+  "day": 9,
+  "title": "Serve Code Search to Agents over MCP",
+  "next": {
+    "day": 10,
+    "title": "Score Retrieval with a Hit-Rate Eval"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 99},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T", "MCP": "M C P"},
+  "keywords": {"tool": "dotnet", "Register": "api", "Run": "csharp"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Give your agent a code search tool.", "cues": {"hookW": "agent"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "tl", "text": "Wrap your search in one tool.", "cues": {"tlW": "tool"}},
+      {"id": "rg", "text": "Register it with one command.", "cues": {"rgW": "Register"}},
+      {"id": "rn", "text": "Run it.", "cues": {"rnW": "Run"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Now any MCP agent can call it.", "cues": {"tkW": "MCP"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Tools or resources: which would you expose first? Comment below!", "cues": {"qW": "Tools"}},
+      {"id": "bye", "text": "Follow for Day 10: Score Retrieval with a Hit-Rate Eval!", "cues": {"end": "Follow", "plug": "Score"}}
+    ]}
+  ]
+}

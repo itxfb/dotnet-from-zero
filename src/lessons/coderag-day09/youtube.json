@@ -1,0 +1,19 @@
+{
+  "title": "MCP Server for Code Search: Give Your Agent a Search Tool",
+  "description": "Your AI agent can't see your code index. Give it a search tool in 8 lines of Python.\n\n✅ Wrap your Chroma search in one MCP tool\n✅ Run the server over stdio\n✅ Register it with one claude mcp add command\n\nDay 9 of Code Search RAG. Next: Day 10, Score Retrieval with a Hit-Rate Eval.\n\nFollow for a new short every day!\n\n#shorts #mcp #aiagents #claudecode #python #aicoding #rag",
+  "tags": [
+    "mcp server python",
+    "build an mcp server",
+    "claude mcp add",
+    "mcp tool for code search",
+    "give ai agent access to codebase",
+    "code search rag",
+    "rag for beginners",
+    "model context protocol tutorial",
+    "mcp stdio server",
+    "chromadb tutorial",
+    "semantic code search python",
+    "claude code mcp"
+  ],
+  "comment": "Tools or resources: which would you expose first? Tell me in the comments! Tip: the name and type hints on search_code describe the tool to the agent, so keep them clear."
+}

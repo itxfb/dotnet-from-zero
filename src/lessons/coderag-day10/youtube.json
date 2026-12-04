@@ -1,0 +1,18 @@
+{
+  "title": "RAG Evaluation: Is Your Code Search Any Good?",
+  "description": "Is your code search actually any good? Put a number on it in 10 lines of Python.\n\n✅ List questions and the file each should find\n✅ Count hits in the top three results\n✅ Run it and get a hit rate\n\nDay 10 of Code Search RAG, the last one! Next: a new series, AI Browser Testing, starting with Add Playwright MCP to Your Agent.\n\nFollow for a new short every day!\n\n#shorts #rag #python #aicoding #coding #programming #aitools",
+  "tags": [
+    "rag evaluation",
+    "hit rate retrieval",
+    "evaluate rag retrieval",
+    "how to test code search",
+    "rag for beginners",
+    "chromadb tutorial",
+    "hit rate at k",
+    "code search rag",
+    "semantic code search python",
+    "measure retrieval quality",
+    "vector search evaluation"
+  ],
+  "comment": "Hit rate or reranking: which would you tune first? Tell me in the comments! Tip: start with a few real questions from your own repo, and rerun the eval after every change to see if the score moves."
+}

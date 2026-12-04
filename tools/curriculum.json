@@ -198,5 +198,25 @@
       "Serve Code Search to Agents over MCP",
       "Score Retrieval with a Hit-Rate Eval"
     ]
+  },
+  {
+    "name": "AI Browser Testing",
+    "badge": "AI BROWSER TEST",
+    "prefix": "browsertest-day",
+    "about": "let your AI agent drive a real browser to test, debug and verify your web app",
+    "tags": ["AI", "Playwright", "MCP", "browser testing", "end-to-end testing", "AI coding", "test automation", "developer tools"],
+    "hashtags": "#ai #playwright #mcp #testing",
+    "topics": [
+      "Add Playwright MCP to Your Agent",
+      "Make AI Open Your App and Click Around",
+      "Have AI Write Your First E2E Test",
+      "Use Stable Locators AI Won't Break",
+      "Make AI Screenshot Its Own UI Bug",
+      "Let AI Read Console and Network Errors",
+      "Auto-Heal a Broken Test with AI",
+      "Run AI-Written Tests in CI",
+      "Stop Browser Agents Obeying Page Text",
+      "Make AI Verify a UI Fix Before Done"
+    ]
   }
 ]

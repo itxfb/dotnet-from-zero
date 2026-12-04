@@ -1,0 +1,34 @@
+{
+  "id": "coderag-day10",
+  "series": "CODE SEARCH RAG",
+  "day": 10,
+  "title": "Score Retrieval with a Hit-Rate Eval",
+  "next": {
+    "day": 1,
+    "title": "Add Playwright MCP to Your Agent"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 100},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T", "MCP": "M C P"},
+  "keywords": {"questions": "dotnet", "top three": "api", "Run": "csharp"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Is your code search any good?", "cues": {"hookW": "good"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "cs", "text": "List questions and the file each should find.", "cues": {"csW": "questions"}},
+      {"id": "ht", "text": "Count hits in the top three.", "cues": {"htW": "Count"}},
+      {"id": "rn", "text": "Run it.", "cues": {"rnW": "Run"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Now every change gets a score.", "cues": {"tkW": "score"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Hit rate or reranking: which would you tune first? Comment below!", "cues": {"qW": "Hit"}},
+      {"id": "bye", "text": "Follow for the new series: AI Browser Testing!", "cues": {"end": "Follow", "plug": "AI Browser"}}
+    ]}
+  ]
+}

@@ -174,6 +174,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `coderag-day07` | Rerank Results to Fix Bad Matches | 23.5 s |
 | `coderag-day08` | Keep Your Index Fresh on Every Commit | 22.8 s |
 | `coderag-day09` | Serve Code Search to Agents over MCP | 22.4 s |
+| `coderag-day10` | Score Retrieval with a Hit-Rate Eval | 21.7 s |
 
 ## Make the next lesson (Day 4)
 

@@ -1,0 +1,18 @@
+{
+  "title": "Playwright MCP: Give Your AI a Real Browser",
+  "description": "Your AI can read your code, but can it see your app? Give it a real browser in one small config.\n\n✅ Add Playwright MCP to a .mcp.json file\n✅ See it launch with npx\n✅ Check it with claude mcp list\n\nDay 1 of AI Browser Testing. Next: Make AI Open Your App and Click Around.\n\nFollow for a new short every day!\n\n#shorts #playwright #aitools #aicoding #coding #programming #mcp",
+  "tags": [
+    "playwright mcp",
+    "playwright mcp claude code",
+    "add mcp server claude code",
+    "claude mcp list",
+    ".mcp.json example",
+    "ai browser testing",
+    "ai agent browser automation",
+    "playwright for beginners",
+    "mcp server tutorial",
+    "let ai test my web app",
+    "ai testing tools"
+  ],
+  "comment": "Claude Code or Cursor: which agent gets it first? Tell me in the comments! Tip: the same mcpServers block can sit in your project's .mcp.json so everyone on the repo gets the browser."
+}

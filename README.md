@@ -176,6 +176,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `coderag-day09` | Serve Code Search to Agents over MCP | 22.4 s |
 | `coderag-day10` | Score Retrieval with a Hit-Rate Eval | 21.7 s |
 | `browsertest-day01` | Add Playwright MCP to Your Agent | 22.8 s |
+| `browsertest-day02` | Make AI Open Your App and Click Around | 22.7 s |
 
 ## Make the next lesson (Day 4)
 

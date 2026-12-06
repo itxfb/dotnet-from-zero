@@ -1621,5 +1621,20 @@
     },
     "playlist": "UExjR1RtRU9KZTI3MC4wMTcyMDhGQUE4NTIzM0Y5",
     "comment": "UgyEAt1C2pif98vhE4V4AaABAg"
+  },
+  "browsertest-day04": {
+    "videoId": "7iqfeViIotU",
+    "date": "2026-12-06",
+    "channel": "Adventure of Career",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false
+    },
+    "playlist": "UExjR1RtRU9KZTI3MC41MjE1MkI0OTQ2QzJGNzNG",
+    "comment": "UgwgEBJxxu8QGYmwvlV4AaABAg"
   }
 }

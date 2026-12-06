@@ -1,0 +1,19 @@
+{
+  "title": "Playwright Locators AI Can't Break (getByRole)",
+  "description": "Does your AI-written test break every time the UI changes? Use a locator that survives.\n\n✅ Ask AI to use getByRole\n✅ Find a button by its role and name\n✅ Run it with npx playwright test\n\nDay 4 of AI Browser Testing. Next: Make AI Screenshot Its Own UI Bug.\n\nFollow for a new short every day!\n\n#shorts #youtubeshorts #playwright #coding #programming #webdevelopment #aitools #testing",
+  "tags": [
+    "playwright locators",
+    "playwright getbyrole",
+    "stable locators playwright",
+    "playwright locators best practices",
+    "playwright selectors for beginners",
+    "ai playwright test",
+    "flaky playwright tests",
+    "npx playwright test",
+    "ai browser testing",
+    "playwright tutorial",
+    "e2e testing for beginners",
+    "claude code playwright"
+  ],
+  "comment": "getByRole or getByTestId: which would you try first? Tell me in the comments! Tip: ask your AI to avoid CSS class selectors, since classes change whenever the design does."
+}

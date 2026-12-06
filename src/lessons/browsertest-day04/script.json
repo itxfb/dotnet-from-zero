@@ -1,0 +1,34 @@
+{
+  "id": "browsertest-day04",
+  "series": "AI BROWSER TEST",
+  "day": 4,
+  "title": "Use Stable Locators AI Won't Break",
+  "next": {
+    "day": 5,
+    "title": "Make AI Screenshot Its Own UI Bug"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 104},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T", "MCP": "M C P", "E2E": "E to E", "npx": "n p x", "getByRole": "get by role", "getByTestId": "get by test I D"},
+  "keywords": {"getByRole": "csharp", "button": "dotnet", "Run": "csharp", "redesigns": "api"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "AI keeps breaking your selectors.", "cues": {"hookW": "breaking"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "cs", "text": "Tell it: use getByRole.", "cues": {"csW": "getByRole"}},
+      {"id": "ht", "text": "It finds the button by role and name.", "cues": {"htW": "role and name"}},
+      {"id": "rn", "text": "Run it with npx playwright test.", "cues": {"rnW": "Run"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Roles survive redesigns.", "cues": {"tkW": "survive redesigns"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "getByRole or getByTestId: which would you try first? Comment below!", "cues": {"qW": "getByRole"}},
+      {"id": "bye", "text": "Follow for Day 5: Make AI Screenshot Its Own UI Bug!", "cues": {"end": "Follow", "plug": "Make AI"}}
+    ]}
+  ]
+}

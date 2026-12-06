@@ -1,0 +1,19 @@
+{
+  "title": "Playwright Screenshot: Make AI See Its UI Bug",
+  "description": "AI can't fix a UI bug it can't see. Show it.\n\n✅ Call page.screenshot in a Playwright test\n✅ Save the whole page as bug.png\n✅ Run it with npx playwright test\n\nDay 5 of AI Browser Testing. Next: Let AI Read Console and Network Errors.\n\nFollow for a new short every day!\n\n#shorts #youtubeshorts #playwright #coding #programming #aitools #webdevelopment #testing",
+  "tags": [
+    "playwright screenshot",
+    "playwright page.screenshot",
+    "playwright full page screenshot",
+    "ai screenshot ui bug",
+    "ai browser testing",
+    "playwright tutorial for beginners",
+    "playwright e2e testing",
+    "npx playwright test",
+    "visual debugging with ai",
+    "claude code playwright",
+    "debug ui bugs with ai",
+    "playwright mcp"
+  ],
+  "comment": "fullPage or one element: which would you try first? Tell me in the comments! Tip: pass the saved bug.png back to your AI and ask it what looks wrong, so it works from the real page."
+}

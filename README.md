@@ -179,6 +179,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `browsertest-day02` | Make AI Open Your App and Click Around | 22.7 s |
 | `browsertest-day03` | Have AI Write Your First E2E Test | 23.4 s |
 | `browsertest-day04` | Use Stable Locators AI Won't Break | 25.3 s |
+| `browsertest-day05` | Make AI Screenshot Its Own UI Bug | 26.2 s |
 
 ## Make the next lesson (Day 4)
 

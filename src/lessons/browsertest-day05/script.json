@@ -1,0 +1,34 @@
+{
+  "id": "browsertest-day05",
+  "series": "AI BROWSER TEST",
+  "day": 5,
+  "title": "Make AI Screenshot Its Own UI Bug",
+  "next": {
+    "day": 6,
+    "title": "Let AI Read Console and Network Errors"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 105},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T", "MCP": "M C P", "E2E": "E to E", "npx": "n p x", "page.screenshot": "page screenshot", "bug.png": "bug dot P N G", "fullPage": "full page"},
+  "keywords": {"screenshot": "csharp", "bug.png": "dotnet", "Run": "csharp", "see": "api"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "AI can't fix bugs it can't see.", "cues": {"hookW": "can't see"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "cs", "text": "Tell it: call page.screenshot.", "cues": {"csW": "page.screenshot"}},
+      {"id": "ht", "text": "It saves the whole page as bug.png.", "cues": {"htW": "bug.png"}},
+      {"id": "rn", "text": "Run it with npx playwright test.", "cues": {"rnW": "Run"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "A screenshot lets AI see the bug.", "cues": {"tkW": "see the bug"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "fullPage or one element: which would you try first? Comment below!", "cues": {"qW": "fullPage"}},
+      {"id": "bye", "text": "Follow for Day 6: Let AI Read Console and Network Errors!", "cues": {"end": "Follow", "plug": "Let AI"}}
+    ]}
+  ]
+}

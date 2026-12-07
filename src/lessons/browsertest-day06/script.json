@@ -1,0 +1,34 @@
+{
+  "id": "browsertest-day06",
+  "series": "AI BROWSER TEST",
+  "day": 6,
+  "title": "Let AI Read Console and Network Errors",
+  "next": {
+    "day": 7,
+    "title": "Auto-Heal a Broken Test with AI"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 106},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T", "MCP": "M C P", "E2E": "E to E", "npx": "n p x", "404": "four oh four", "localhost": "local host"},
+  "keywords": {"console": "csharp", "404": "dotnet", "Run": "csharp", "errors": "api"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Your page fails silently. AI can hear it.", "cues": {"hookW": "silently"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "cs", "text": "Listen for console errors.", "cues": {"csW": "console"}},
+      {"id": "ht", "text": "Then log any failed response.", "cues": {"htW": "failed"}},
+      {"id": "rn", "text": "Run it, and AI sees the 404.", "cues": {"rnW": "Run"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Console and network logs show AI why it broke.", "cues": {"tkW": "why it broke"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Console or network errors: which would you check first? Comment below!", "cues": {"qW": "Console"}},
+      {"id": "bye", "text": "Follow for Day 7: Auto-Heal a Broken Test with AI!", "cues": {"end": "Follow", "plug": "Auto-Heal"}}
+    ]}
+  ]
+}

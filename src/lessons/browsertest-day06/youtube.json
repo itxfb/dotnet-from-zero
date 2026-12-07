@@ -1,0 +1,19 @@
+{
+  "title": "Playwright Console Errors: Make AI Hear Your Page Fail",
+  "description": "Your page can fail silently. Let AI hear it.\n\n✅ Listen for console errors in a Playwright test\n✅ Log any failed network response\n✅ Run it with npx playwright test and spot the 404\n\nDay 6 of AI Browser Testing. Next: Auto-Heal a Broken Test with AI.\n\nFollow for a new short every day!\n\n#shorts #playwright #testautomation #aitesting #softwaretesting #webdevelopment #coding",
+  "tags": [
+    "playwright console errors",
+    "playwright page.on console",
+    "playwright network errors",
+    "playwright log failed requests",
+    "playwright response status",
+    "ai browser testing",
+    "debug web app with ai",
+    "playwright tutorial for beginners",
+    "npx playwright test",
+    "claude code playwright",
+    "ai read console errors",
+    "playwright 404 error"
+  ],
+  "comment": "Console or network errors: which would you check first? Tell me in the comments! Tip: paste the logged 404 line into your AI chat and ask it which request broke the page."
+}

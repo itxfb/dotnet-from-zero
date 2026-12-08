@@ -1,0 +1,34 @@
+{
+  "id": "browsertest-day07",
+  "series": "AI BROWSER TEST",
+  "day": 7,
+  "title": "Auto-Heal a Broken Test with AI",
+  "next": {
+    "day": 8,
+    "title": "Run AI-Written Tests in CI"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 107},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T", "MCP": "M C P", "E2E": "E to E", "npx": "n p x", "CI": "C I", "localhost": "local host"},
+  "keywords": {"test": "csharp", "locator": "dotnet", "Run": "csharp", "fixes": "api"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Your test broke. Let AI fix it.", "cues": {"hookW": "broke"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "rn", "text": "Run it. The button was renamed.", "cues": {"rnW": "Run"}},
+      {"id": "pa", "text": "Paste the error, and AI fixes the locator.", "cues": {"paW": "fixes"}},
+      {"id": "ag", "text": "Run again. Green.", "cues": {"agW": "Green"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "The error tells AI exactly what to heal.", "cues": {"tkW": "heal"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Locator or timeout: which breaks your tests more? Comment below!", "cues": {"qW": "Locator"}},
+      {"id": "bye", "text": "Follow for Day 8: Run AI-Written Tests in CI!", "cues": {"end": "Follow", "plug": "Run"}}
+    ]}
+  ]
+}

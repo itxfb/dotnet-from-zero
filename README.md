@@ -181,6 +181,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `browsertest-day04` | Use Stable Locators AI Won't Break | 25.3 s |
 | `browsertest-day05` | Make AI Screenshot Its Own UI Bug | 26.2 s |
 | `browsertest-day06` | Let AI Read Console and Network Errors | 25.7 s |
+| `browsertest-day07` | Auto-Heal a Broken Test with AI | 25.8 s |
 
 ## Make the next lesson (Day 4)
 

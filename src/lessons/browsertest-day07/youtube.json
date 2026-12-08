@@ -1,0 +1,19 @@
+{
+  "title": "Playwright Test Broke? Let AI Auto-Heal It in Seconds",
+  "description": "Your test broke? Let AI fix it.\n\n✅ Run a Playwright test and see the failed locator\n✅ Paste the error so AI fixes the locator\n✅ Run again and watch it go green\n\nDay 7 of AI Browser Testing. Next: Run AI-Written Tests in CI.\n\nFollow for a new short every day!\n\n#shorts #playwright #testautomation #ai #aitools #softwaretesting #webdev #coding",
+  "tags": [
+    "playwright test failing",
+    "fix broken playwright test",
+    "playwright locator not found",
+    "playwright getByRole",
+    "self healing tests",
+    "auto heal test with ai",
+    "ai browser testing",
+    "playwright tutorial for beginners",
+    "npx playwright test",
+    "claude code playwright",
+    "fix flaky e2e test with ai",
+    "playwright timeout waiting for locator"
+  ],
+  "comment": "Locator or timeout: which breaks your tests more? Tell me in the comments! Tip: paste the full error, not just the test, so AI sees exactly which locator failed."
+}

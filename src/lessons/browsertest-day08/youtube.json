@@ -1,0 +1,19 @@
+{
+  "title": "Playwright in GitHub Actions: Run AI Tests on Every Push",
+  "description": "Run your AI-written tests on every push, not just on your laptop.\n\n✅ Add one GitHub Actions workflow file\n✅ Install Playwright browsers, then run the tests\n✅ Push and let CI run them for you\n\nDay 8 of AI Browser Testing. Next: Stop Browser Agents Obeying Page Text.\n\nFollow for a new short every day!\n\n#shorts #playwright #githubactions #cicd #testautomation #softwaretesting #webdev #coding",
+  "tags": [
+    "playwright github actions",
+    "run playwright tests in ci",
+    "playwright ci tutorial",
+    "github actions e2e tests",
+    "npx playwright install --with-deps",
+    "playwright workflow yaml",
+    "run ai written tests in ci",
+    "ai browser testing",
+    "playwright tutorial for beginners",
+    "automate e2e tests on push",
+    "ci cd for beginners",
+    "github actions for beginners"
+  ],
+  "comment": "Push or pull request: which should trigger your tests? Tell me in the comments! Tip: the Playwright docs workflow also runs on pull requests, so broken tests get caught before merging."
+}

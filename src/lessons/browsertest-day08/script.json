@@ -1,0 +1,34 @@
+{
+  "id": "browsertest-day08",
+  "series": "AI BROWSER TEST",
+  "day": 8,
+  "title": "Run AI-Written Tests in CI",
+  "next": {
+    "day": 9,
+    "title": "Stop Browser Agents Obeying Page Text"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 108},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T", "MCP": "M C P", "E2E": "E to E", "npx": "n p x", "CI": "C I", "localhost": "local host"},
+  "keywords": {"tests": "csharp", "workflow": "dotnet", "Install": "api", "run": "csharp", "Green": "api"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Make CI run your AI tests.", "cues": {"hookW": "CI"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "wf", "text": "Add one workflow file.", "cues": {"wfW": "workflow"}},
+      {"id": "in", "text": "Install the browsers, then run the tests.", "cues": {"inW": "Install", "ruW": "run"}},
+      {"id": "pu", "text": "Push, and CI runs them. Green.", "cues": {"puW": "Push", "grW": "Green"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Every push now tests your app.", "cues": {"tkW": "push"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Push or pull request: which should trigger your tests? Comment below!", "cues": {"qW": "Push"}},
+      {"id": "bye", "text": "Follow for Day 9: Stop Browser Agents Obeying Page Text!", "cues": {"end": "Follow", "plug": "Stop"}}
+    ]}
+  ]
+}

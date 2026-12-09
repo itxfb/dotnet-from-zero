@@ -182,6 +182,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `browsertest-day05` | Make AI Screenshot Its Own UI Bug | 26.2 s |
 | `browsertest-day06` | Let AI Read Console and Network Errors | 25.7 s |
 | `browsertest-day07` | Auto-Heal a Broken Test with AI | 25.8 s |
+| `browsertest-day08` | Run AI-Written Tests in CI | 24.3 s |
 
 ## Make the next lesson (Day 4)
 

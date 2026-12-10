@@ -1,0 +1,19 @@
+{
+  "title": "Playwright MCP Allowed Origins: Stop Page Text Orders",
+  "description": "A web page can hide text that gives your AI agent orders. Here is one setting to limit where it browses.\n\n✅ Add --allowed-origins to your Playwright MCP args\n✅ Point it at your own app, like localhost:3000\n✅ Run claude mcp list to see the server connected\n\nDay 9 of AI Browser Testing. Next: Make AI Verify a UI Fix Before Done.\n\nFollow for a new short every day!\n\n#shorts #playwright #aitools #aiagents #promptinjection #aisecurity #webdev #coding",
+  "tags": [
+    "playwright mcp allowed origins",
+    "playwright mcp security",
+    "prompt injection browser agent",
+    "stop ai agent obeying web page",
+    "ai browser agent security",
+    "playwright mcp config",
+    ".mcp.json playwright",
+    "claude mcp list",
+    "ai browser testing",
+    "prompt injection for beginners",
+    "limit ai agent browsing",
+    "playwright mcp tutorial"
+  ],
+  "comment": "Allow list or block list: which would you start with? Tell me in the comments! Tip: the Playwright MCP docs say these origin flags are not a security boundary, so still treat page text as data."
+}

@@ -184,6 +184,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `browsertest-day07` | Auto-Heal a Broken Test with AI | 25.8 s |
 | `browsertest-day08` | Run AI-Written Tests in CI | 24.3 s |
 | `browsertest-day09` | Stop Browser Agents Obeying Page Text | 28.9 s |
+| `browsertest-day10` | Make AI Verify a UI Fix Before Done | 25.4 s |
 
 ## Make the next lesson (Day 4)
 

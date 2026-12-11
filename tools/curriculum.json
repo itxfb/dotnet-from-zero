@@ -218,5 +218,25 @@
       "Stop Browser Agents Obeying Page Text",
       "Make AI Verify a UI Fix Before Done"
     ]
+  },
+  {
+    "name": "AI Refactoring",
+    "badge": "AI REFACTORING",
+    "prefix": "refactor-day",
+    "about": "safely modernize legacy code with AI using tests, small steps and automated checks",
+    "tags": ["AI", "refactoring", "legacy code", "code migration", "AI coding", "testing", "clean code", "developer tools"],
+    "hashtags": "#ai #refactoring #legacycode #aicoding",
+    "topics": [
+      "Make AI Explain Legacy Code First",
+      "Lock In Old Behavior with a Test",
+      "Refactor One Small Step at a Time",
+      "Rename Across Files Safely with AI",
+      "Split a Giant Function with AI",
+      "Replace Magic Values with Constants",
+      "Upgrade a Dependency with an AI Fix Loop",
+      "Migrate a Codebase in Batches",
+      "Delete Dead Code with AI Evidence",
+      "Prove a Refactor Changed No Behavior"
+    ]
   }
 ]

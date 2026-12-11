@@ -1,0 +1,19 @@
+{
+  "title": "Make AI Verify a UI Fix Before It Says Done",
+  "description": "AI says it fixed your UI. Make it prove it first.\n\n✅ Ask the agent for a Playwright test of the fix\n✅ Check the button is visible on the real page\n✅ Run npx playwright test and only accept a pass\n\nDay 10 of AI Browser Testing, the last one in this series. Next: a new series, AI Refactoring, starting with Make AI Explain Legacy Code First.\n\nFollow for a new short every day!\n\n#shorts #playwright #aitools #aiagents #coding #programming #webdev #softwaretesting",
+  "tags": [
+    "verify ui fix with ai",
+    "ai agent verify fix",
+    "playwright test for ui fix",
+    "playwright toBeVisible",
+    "playwright getByRole",
+    "npx playwright test",
+    "ai browser testing",
+    "ai coding agent testing",
+    "playwright tutorial for beginners",
+    "make ai prove its fix",
+    "e2e test ai agent",
+    "playwright ai testing"
+  ],
+  "comment": "Screenshot or test: which proves a fix better? Tell me in the comments! Tip: put the check in the prompt, like 'not done until npx playwright test passes', so the agent runs it every time."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "browsertest-day10",
+  "series": "AI BROWSER TEST",
+  "day": 10,
+  "title": "Make AI Verify a UI Fix Before Done",
+  "next": {
+    "day": 1,
+    "title": "Make AI Explain Legacy Code First"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 110},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T", "MCP": "M C P", "E2E": "E to E", "npx": "n p x", "CI": "C I", "localhost": "local host"},
+  "keywords": {"test": "api", "visible": "csharp", "passed": "dotnet", "done": "csharp"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "AI says fixed? Make it prove it.", "cues": {"hookW": "prove"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "hi", "text": "Before it says done, ask for a test of the fix.", "cues": {"hiW": "test"}},
+      {"id": "al", "text": "Open the page, check the button is visible.", "cues": {"alW": "visible"}},
+      {"id": "ru", "text": "Run it. One passed, so now it's done.", "cues": {"ruW": "Run", "coW": "passed"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "No passing check, no done.", "cues": {"tkW": "passing"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Screenshot or test: which proves a fix better? Comment below!", "cues": {"qW": "Screenshot"}},
+      {"id": "bye", "text": "Follow for the new series: AI Refactoring!", "cues": {"end": "Follow", "plug": "AI"}}
+    ]}
+  ]
+}

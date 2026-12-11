@@ -197,6 +197,8 @@ import {BrowsertestDay08} from './browsertest-day08/BrowsertestDay08';
 import browsertestDay08Timeline from './browsertest-day08/timeline.json';
 import {BrowsertestDay09} from './browsertest-day09/BrowsertestDay09';
 import browsertestDay09Timeline from './browsertest-day09/timeline.json';
+import {BrowsertestDay10} from './browsertest-day10/BrowsertestDay10';
+import browsertestDay10Timeline from './browsertest-day10/timeline.json';
 import {HarnessDay01} from './harness-day01/HarnessDay01';
 import harnessDay01Timeline from './harness-day01/timeline.json';
 import {HarnessDay02} from './harness-day02/HarnessDay02';
@@ -338,6 +340,7 @@ export const LESSONS: Lesson[] = [
   lesson('browsertest-day07', browsertestDay07Timeline, BrowsertestDay07),
   lesson('browsertest-day08', browsertestDay08Timeline, BrowsertestDay08),
   lesson('browsertest-day09', browsertestDay09Timeline, BrowsertestDay09),
+  lesson('browsertest-day10', browsertestDay10Timeline, BrowsertestDay10),
 ];
 
 export const lessonVideo = (l: Lesson): React.FC => {

@@ -1,0 +1,18 @@
+{
+  "title": "Make AI Explain Legacy Code Before You Refactor",
+  "description": "Stop refactoring code you can't explain. Make AI explain it first.\n\n✅ Write a prompt that says: explain, change nothing\n✅ Ask for the risky parts to be listed\n✅ Run it with claude -p and read the summary\n\nDay 1 of AI Refactoring. Next: Day 2, Lock In Old Behavior with a Test.\n\nFollow for a new short every day!\n\n#shorts #coding #programming #ai #aitools #claudecode #softwaredevelopment",
+  "tags": [
+    "explain legacy code with ai",
+    "ai refactoring",
+    "refactor legacy code with ai",
+    "understand legacy code",
+    "claude code tutorial",
+    "claude -p",
+    "ai coding agent for beginners",
+    "safe refactoring with ai",
+    "legacy code refactoring",
+    "ai prompt to explain code",
+    "claude code print mode"
+  ],
+  "comment": "Explain or test first: which would you pick? Tell me in the comments! Tip: add 'change nothing' to the prompt so the AI only reads and explains your code."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "refactor-day02",
+  "series": "AI REFACTORING",
+  "day": 2,
+  "title": "Lock In Old Behavior with a Test",
+  "next": {
+    "day": 3,
+    "title": "Refactor One Small Step at a Time"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 112},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T", "MCP": "M C P", "E2E": "E to E", "npx": "n p x", "CI": "C I", "localhost": "local host"},
+  "keywords": {"safety": "api", "answer": "csharp", "Green": "dotnet", "locked": "csharp"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop refactoring without a safety net.", "cues": {"hookW": "safety"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "hi", "text": "Run the old code once.", "cues": {"hiW": "old"}},
+      {"id": "al", "text": "Copy its answer into a test.", "cues": {"alW": "answer"}},
+      {"id": "ru", "text": "Run it. Green means locked.", "cues": {"ruW": "Run", "grW": "Green"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Test first, then change.", "cues": {"tkW": "first"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Tests or prompts: which would you write first? Comment below!", "cues": {"qW": "Tests"}},
+      {"id": "bye", "text": "Follow for Day 3: Refactor One Small Step at a Time!", "cues": {"end": "Follow", "plug": "Refactor"}}
+    ]}
+  ]
+}

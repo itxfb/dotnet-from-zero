@@ -1,0 +1,18 @@
+{
+  "title": "Lock In Old Behavior with a Test Before AI Refactors",
+  "description": "Refactor safely: write a test that locks in what the old code does.\n\n✅ Run the old code once and note its answer\n✅ Copy that answer into a test\n✅ Run dotnet test: green means behavior is locked\n\nDay 2 of AI Refactoring. Next: Day 3, Refactor One Small Step at a Time.\n\nFollow for a new short every day!\n\n#shorts #coding #programming #ai #codingtips #unittesting #csharp",
+  "tags": [
+    "lock in old behavior with a test",
+    "characterization test",
+    "refactor legacy code safely",
+    "ai refactoring",
+    "write test before refactoring",
+    "unit test legacy code",
+    "xunit tutorial",
+    "dotnet test",
+    "c# unit test for beginners",
+    "safe refactoring with ai",
+    "refactoring with tests"
+  ],
+  "comment": "Tests or prompts: which would you write first? Tell me in the comments! Tip: run the old code once and copy its real output into the test, so the test records what it does today."
+}

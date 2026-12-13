@@ -186,6 +186,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `browsertest-day09` | Stop Browser Agents Obeying Page Text | 28.9 s |
 | `browsertest-day10` | Make AI Verify a UI Fix Before Done | 25.4 s |
 | `refactor-day01` | Make AI Explain Legacy Code First | 25.2 s |
+| `refactor-day02` | Lock In Old Behavior with a Test | 23.0 s |
 
 ## Make the next lesson (Day 4)
 

@@ -1,0 +1,34 @@
+{
+  "id": "refactor-day03",
+  "series": "AI REFACTORING",
+  "day": 3,
+  "title": "Refactor One Small Step at a Time",
+  "next": {
+    "day": 4,
+    "title": "Rename Across Files Safely with AI"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 113},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T", "MCP": "M C P", "E2E": "E to E", "npx": "n p x", "CI": "C I", "localhost": "local host"},
+  "keywords": {"small": "api", "name": "csharp", "green": "dotnet", "Small": "api"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop asking AI for everything at once.", "cues": {"hookW": "everything"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "hi", "text": "Ask for one small change.", "cues": {"hiW": "small"}},
+      {"id": "al", "text": "Swap the magic number for a name.", "cues": {"alW": "Swap"}},
+      {"id": "ru", "text": "Run the test. Still green.", "cues": {"ruW": "Run", "grW": "green"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Small step, test, repeat.", "cues": {"tkW": "Small"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Constants or methods: which would you extract first? Comment below!", "cues": {"qW": "Constants"}},
+      {"id": "bye", "text": "Follow for Day 4: Rename Across Files Safely with AI!", "cues": {"end": "Follow", "plug": "Rename"}}
+    ]}
+  ]
+}

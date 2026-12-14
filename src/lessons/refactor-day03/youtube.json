@@ -1,0 +1,18 @@
+{
+  "title": "Refactor with AI One Small Step at a Time",
+  "description": "Stop asking AI to rewrite everything at once.\n\n✅ Ask AI for one small change only\n✅ Swap a magic number for a named constant\n✅ Run the test: still green means it is safe\n\nDay 3 of AI Refactoring. Next: Day 4, Rename Across Files Safely with AI.\n\nFollow for a new short every day!\n\n#shorts #coding #programming #ai #codingtips #refactoring #csharp",
+  "tags": [
+    "refactor with ai",
+    "refactor one small step at a time",
+    "ai refactoring",
+    "safe refactoring with ai",
+    "refactor legacy code",
+    "small refactoring steps",
+    "extract constant refactoring",
+    "magic number refactoring",
+    "dotnet test",
+    "c# refactoring for beginners",
+    "refactoring with tests"
+  ],
+  "comment": "Constants or methods: which would you extract first? Tell me in the comments! Tip: ask your AI for one change at a time, then run your tests before asking for the next."
+}

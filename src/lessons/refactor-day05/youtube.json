@@ -1,0 +1,19 @@
+{
+  "title": "Split a Giant Function with AI in 25 Seconds",
+  "description": "Stop writing one giant function.\n\n✅ Ask AI to split code into small methods\n✅ One job per method\n✅ Run it: same output means the refactor is safe\n\nDay 5 of AI Refactoring. Next: Day 6, Replace Magic Values with Constants.\n\nFollow for a new short every day!\n\n#shorts #coding #programming #ai #codingtips #refactoring #csharp #dotnet",
+  "tags": [
+    "split a giant function",
+    "split large function with ai",
+    "refactor long method",
+    "ai refactoring",
+    "refactor with ai",
+    "break up big function",
+    "extract method c#",
+    "refactor legacy code",
+    "clean code for beginners",
+    "dotnet run",
+    "c# refactoring for beginners",
+    "small functions clean code"
+  ],
+  "comment": "Small methods or one big one: which do you prefer? Tell me in the comments! Tip: after splitting, rerun your test so the output proves nothing changed."
+}

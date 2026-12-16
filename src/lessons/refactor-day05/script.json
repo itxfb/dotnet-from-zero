@@ -1,0 +1,34 @@
+{
+  "id": "refactor-day05",
+  "series": "AI REFACTORING",
+  "day": 5,
+  "title": "Split a Giant Function with AI",
+  "next": {
+    "day": 6,
+    "title": "Replace Magic Values with Constants"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 115},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T", "MCP": "M C P", "E2E": "E to E", "npx": "n p x", "CI": "C I", "localhost": "local host", "IDE": "I D E", "AddTax": "add tax"},
+  "keywords": {"split": "api", "Sum": "csharp", "AddTax": "csharp", "Same": "dotnet"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop writing one giant function.", "cues": {"hookW": "giant"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "hi", "text": "Ask AI to split it into Sum and AddTax.", "cues": {"hiW": "split", "sumW": "Sum", "taxW": "AddTax"}},
+      {"id": "al", "text": "One job per method.", "cues": {"alW": "One"}},
+      {"id": "ru", "text": "Now run it. Same output.", "cues": {"ruW": "run", "saW": "Same"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Split small, then rerun your test.", "cues": {"tkW": "Split"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Small methods or one big one: which do you prefer? Comment below!", "cues": {"qW": "Small"}},
+      {"id": "bye", "text": "Follow for Day 6: Replace Magic Values with Constants!", "cues": {"end": "Follow", "plug": "Replace"}}
+    ]}
+  ]
+}

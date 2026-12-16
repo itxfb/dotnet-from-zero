@@ -189,6 +189,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `refactor-day02` | Lock In Old Behavior with a Test | 23.0 s |
 | `refactor-day03` | Refactor One Small Step at a Time | 24.3 s |
 | `refactor-day04` | Rename Across Files Safely with AI | 25.9 s |
+| `refactor-day05` | Split a Giant Function with AI | 24.8 s |
 
 ## Make the next lesson (Day 4)
 

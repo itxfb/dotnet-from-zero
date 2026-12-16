@@ -1,0 +1,19 @@
+{
+  "title": "Rename Across Files Safely with AI (No Find & Replace)",
+  "description": "Stop renaming with find and replace.\n\n✅ Ask AI to rename a method everywhere\n✅ Every call site changes together\n✅ Build and run: same output means it is safe\n\nDay 4 of AI Refactoring. Next: Day 5, Split a Giant Function with AI.\n\nFollow for a new short every day!\n\n#shorts #coding #programming #ai #aitools #codingtips #refactoring #csharp",
+  "tags": [
+    "rename across files with ai",
+    "rename method safely",
+    "ai refactoring",
+    "refactor with ai",
+    "safe refactoring with ai",
+    "find and replace vs rename refactoring",
+    "ide rename refactor",
+    "rename method c#",
+    "refactor legacy code",
+    "dotnet run",
+    "c# refactoring for beginners",
+    "refactoring with tests"
+  ],
+  "comment": "Find and replace or IDE rename: which do you trust? Tell me in the comments! Tip: after any rename, build and run before you commit, so the compiler catches a missed spot."
+}

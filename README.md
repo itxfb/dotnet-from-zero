@@ -190,6 +190,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `refactor-day03` | Refactor One Small Step at a Time | 24.3 s |
 | `refactor-day04` | Rename Across Files Safely with AI | 25.9 s |
 | `refactor-day05` | Split a Giant Function with AI | 24.8 s |
+| `refactor-day06` | Replace Magic Values with Constants | 25.5 s |
 
 ## Make the next lesson (Day 4)
 

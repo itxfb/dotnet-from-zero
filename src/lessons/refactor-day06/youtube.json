@@ -1,0 +1,19 @@
+{
+  "title": "Replace Magic Numbers with Constants in 25 Seconds",
+  "description": "Stop guessing what 1.08 means.\n\n✅ Ask AI to name a magic number\n✅ Replace 1.08m with a TaxRate constant\n✅ Run it: same output means the refactor is safe\n\nDay 6 of AI Refactoring. Next: Day 7, Upgrade a Dependency with an AI Fix Loop.\n\nFollow for a new short every day!\n\n#shorts #coding #programming #codingtips #refactoring #csharp #dotnet #ai",
+  "tags": [
+    "replace magic numbers with constants",
+    "magic numbers in code",
+    "what is a magic number",
+    "c# const",
+    "c# constants for beginners",
+    "refactor with ai",
+    "ai refactoring",
+    "refactor legacy code",
+    "clean code for beginners",
+    "named constants",
+    "dotnet run",
+    "c# refactoring for beginners"
+  ],
+  "comment": "Constants or comments: which explains code better? Tell me in the comments! Tip: after naming a constant, rerun your test so the same output proves nothing changed."
+}

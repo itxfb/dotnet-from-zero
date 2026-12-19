@@ -191,6 +191,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `refactor-day04` | Rename Across Files Safely with AI | 25.9 s |
 | `refactor-day05` | Split a Giant Function with AI | 24.8 s |
 | `refactor-day06` | Replace Magic Values with Constants | 25.5 s |
+| `refactor-day07` | Upgrade a Dependency with an AI Fix Loop | 24.6 s |
 
 ## Make the next lesson (Day 4)
 

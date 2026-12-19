@@ -1,0 +1,19 @@
+{
+  "title": "Upgrade a Dependency Without Breaking Your Build",
+  "description": "Upgrade a package without fear.\n\n✅ Branch first, then upgrade one package\n✅ Build fails? Paste the error to AI\n✅ Rebuild until it is green\n\nDay 7 of AI Refactoring. Next: Day 8, Migrate a Codebase in Batches.\n\nFollow for a new short every day!\n\n#shorts #coding #programming #ai #csharp #dotnet #refactoring #codingtips",
+  "tags": [
+    "upgrade a dependency",
+    "how to upgrade nuget package",
+    "dotnet add package",
+    "update dependencies safely",
+    "fix build errors with ai",
+    "ai fix loop",
+    "refactor with ai",
+    "ai refactoring",
+    "refactor legacy code",
+    "dotnet build",
+    "upgrade package breaking changes",
+    "c# for beginners"
+  ],
+  "comment": "One package or all at once: which would you upgrade first? Tell me in the comments! Tip: do the upgrade on its own git branch so you can throw it away if the fix loop goes wrong."
+}

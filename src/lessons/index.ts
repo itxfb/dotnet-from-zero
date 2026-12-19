@@ -211,6 +211,8 @@ import {RefactorDay05} from './refactor-day05/RefactorDay05';
 import refactorDay05Timeline from './refactor-day05/timeline.json';
 import {RefactorDay06} from './refactor-day06/RefactorDay06';
 import refactorDay06Timeline from './refactor-day06/timeline.json';
+import {RefactorDay07} from './refactor-day07/RefactorDay07';
+import refactorDay07Timeline from './refactor-day07/timeline.json';
 import {HarnessDay01} from './harness-day01/HarnessDay01';
 import harnessDay01Timeline from './harness-day01/timeline.json';
 import {HarnessDay02} from './harness-day02/HarnessDay02';
@@ -359,6 +361,7 @@ export const LESSONS: Lesson[] = [
   lesson('refactor-day04', refactorDay04Timeline, RefactorDay04),
   lesson('refactor-day05', refactorDay05Timeline, RefactorDay05),
   lesson('refactor-day06', refactorDay06Timeline, RefactorDay06),
+  lesson('refactor-day07', refactorDay07Timeline, RefactorDay07),
 ];
 
 export const lessonVideo = (l: Lesson): React.FC => {

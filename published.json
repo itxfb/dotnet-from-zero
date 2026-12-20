@@ -1861,5 +1861,20 @@
     },
     "playlist": "UExiU2tSbmhaNkU2SS41MzJCQjBCNDIyRkJDN0VD",
     "comment": "Ugy2aiRFqnLRFLkMxKB4AaABAg"
+  },
+  "refactor-day08": {
+    "videoId": "TaVJ9lDdaHU",
+    "date": "2026-12-20",
+    "channel": "Adventure of Career",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false
+    },
+    "playlist": "UExiU2tSbmhaNkU2SS5DQUNERDQ2NkIzRUQxNTY1",
+    "comment": "Ugz8YoT32b1CH8tpKnJ4AaABAg"
   }
 }

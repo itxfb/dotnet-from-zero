@@ -1,0 +1,19 @@
+{
+  "title": "Migrate a Codebase in Batches, Not All at Once",
+  "description": "Migrate hundreds of files without chaos.\n\n✅ Give AI one small batch of files\n✅ Run the tests on that batch\n✅ Green? Commit, then take the next batch\n\nDay 8 of AI Refactoring. Next: Day 9, Delete Dead Code with AI Evidence.\n\nFollow for a new short every day!\n\n#shorts #coding #programming #ai #aitools #csharp #dotnet #refactoring",
+  "tags": [
+    "migrate a codebase",
+    "codebase migration with ai",
+    "migrate code in batches",
+    "ai code migration",
+    "refactor with ai",
+    "ai refactoring",
+    "refactor legacy code",
+    "dotnet test",
+    "git commit small steps",
+    "large scale refactoring",
+    "legacy code migration",
+    "c# for beginners"
+  ],
+  "comment": "Five files or fifty: which batch size would you pick? Tell me in the comments! Tip: keep each batch small enough that one failing test points to a few files, so you can undo just that batch."
+}

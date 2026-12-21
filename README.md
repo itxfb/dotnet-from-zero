@@ -193,6 +193,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `refactor-day06` | Replace Magic Values with Constants | 25.5 s |
 | `refactor-day07` | Upgrade a Dependency with an AI Fix Loop | 24.6 s |
 | `refactor-day08` | Migrate a Codebase in Batches | 24.8 s |
+| `refactor-day09` | Delete Dead Code with AI Evidence | 25.1 s |
 
 ## Make the next lesson (Day 4)
 

@@ -1,0 +1,19 @@
+{
+  "title": "Delete Dead Code Safely: Get Proof First with AI",
+  "description": "Is this code even used? Get proof before you delete it.\n\n✅ Ask AI to find every use of a method\n✅ git grep shows one match: only the definition\n✅ No callers? Delete it, then run the tests\n\nDay 9 of AI Refactoring. Next: Day 10, Prove a Refactor Changed No Behavior.\n\nFollow for a new short every day!\n\n#shorts #coding #programming #ai #refactoring #csharp #dotnet #cleancode",
+  "tags": [
+    "delete dead code",
+    "remove dead code safely",
+    "find unused code",
+    "dead code removal with ai",
+    "refactor with ai",
+    "ai refactoring",
+    "refactor legacy code",
+    "git grep",
+    "find unused methods",
+    "clean code for beginners",
+    "legacy code cleanup",
+    "c# for beginners"
+  ],
+  "comment": "Delete now or prove first: which would you do? Tell me in the comments! Tip: also search for the name inside strings and config files, since reflection or settings can call code a plain search will not link."
+}

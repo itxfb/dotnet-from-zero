@@ -1,0 +1,19 @@
+{
+  "title": "AI Refactoring: Did It Change Your Code's Behavior?",
+  "description": "AI rewrote your function. Does it still do the same thing?\n\n✅ Keep the old function beside the new one\n✅ Compare both on inputs from 0 to 1,000\n✅ Catch a one-character bug, fix it, run again\n\nDay 10 of AI Refactoring, the series finale. Next: Agent Skills, Day 1, Write Your First SKILL.md.\n\nFollow for a new short every day!\n\n#shorts #coding #programming #ai #aicoding #refactoring #csharp #dotnet",
+  "tags": [
+    "ai refactoring",
+    "refactor code with ai",
+    "how to test a refactor",
+    "verify ai generated code",
+    "compare old and new code",
+    "refactoring without breaking code",
+    "characterization testing",
+    "golden master testing",
+    "refactor legacy code",
+    "ai coding mistakes",
+    "off by one error",
+    "c# for beginners"
+  ],
+  "comment": "Unit tests or a compare loop: which would you use? Extra tip: a match only covers the inputs you tried, so include edges like negatives, the largest values and each if boundary."
+}

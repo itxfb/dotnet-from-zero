@@ -238,5 +238,25 @@
       "Delete Dead Code with AI Evidence",
       "Prove a Refactor Changed No Behavior"
     ]
+  },
+  {
+    "name": "Agent Skills",
+    "badge": "AGENT SKILLS",
+    "prefix": "skills-day",
+    "about": "teach your AI agent repeatable workflows with portable SKILL.md folders",
+    "tags": ["AI", "agent skills", "SKILL.md", "AI coding", "AI agents", "MCP", "Claude Code", "developer tools"],
+    "hashtags": "#ai #agentskills #aicoding #devtools",
+    "topics": [
+      "Write Your First SKILL.md",
+      "Fix a Skill That Never Triggers",
+      "Bundle a Script Inside a Skill",
+      "Split a Long Skill into Reference Files",
+      "Feed Your Live Git Diff into a Skill",
+      "Lock a Risky Skill to Manual Runs",
+      "Audit a Downloaded Skill Before Use",
+      "Use One Skill Across Different Agents",
+      "Serve Skills from Your MCP Server",
+      "Test a Skill with Evals"
+    ]
   }
 ]

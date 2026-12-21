@@ -1,0 +1,36 @@
+{
+  "id": "refactor-day10",
+  "series": "AI REFACTORING",
+  "day": 10,
+  "title": "Prove a Refactor Changed No Behavior",
+  "next": {
+    "day": 1,
+    "title": "Write Your First SKILL.md"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 120},
+  "pronounce": {"AI": "A I", "RAG": "rag", "Claude": "clawd", "GPT": "G P T", "MCP": "M C P", "E2E": "E to E", "npx": "n p x", "CI": "C I", "localhost": "local host", "IDE": "I D E"},
+  "keywords": {"behavior": "api", "evidence": "csharp", "differ": "api", "Skills": "dotnet"},
+  "timing": {"leadIn": 0.35, "sentenceGap": 0.3, "colonGap": 0.38, "lineGap": 0.42, "sceneGap": 0.6, "sceneLead": 0.35, "tail": 1.25},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Did AI change your code's behavior?", "cues": {"hookW": "behavior"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "keep", "text": "Keep the old function beside the new one.", "cues": {"keepW": "old", "newW": "new"}},
+      {"id": "loop", "text": "Give both the same inputs, zero to a thousand.", "cues": {"loopW": "same"}},
+      {"id": "run", "text": "Run it. At 100, they differ!", "cues": {"runW": "Run", "badW": "differ"}},
+      {"id": "fix", "text": "AI wrote greater-or-equal. Fix it and rerun.", "cues": {"geW": "greater-or-equal", "fixW": "Fix", "againW": "rerun"}},
+      {"id": "zero", "text": "Zero different.", "cues": {"zeroW": "Zero"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Same inputs, same outputs: that's your evidence.", "cues": {"tkW": "Same"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Unit tests or a compare loop: which would you use? Comment below!", "cues": {"qW": "Unit"}},
+      {"id": "bye", "text": "Follow for the new series: Agent Skills!", "cues": {"end": "Follow", "plug": "Agent"}}
+    ]}
+  ]
+}

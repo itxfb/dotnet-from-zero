@@ -1,0 +1,6 @@
+{
+  "title": "SKILL.md Tutorial: Stop Repeating Yourself to AI",
+  "description": "Still typing the same instructions to your AI? Save them once as a skill.\n\n✅ Where SKILL.md goes in Claude Code\n✅ The name and description at the top\n✅ Plain-English steps, run with /commit-message\n\nDay 1 of Agent Skills. Next: Fix a Skill That Never Triggers.\nFollow for a new short every day!\n\n#shorts #claudecode #agentskills #skillmd #aiagents #aicoding",
+  "tags": ["SKILL.md tutorial", "claude code skills", "agent skills", "how to write SKILL.md", "claude skills for beginners", "create a claude code skill", "claude code tutorial", "ai agent skills", "ai commit message", "claude code commit message", "ai coding for beginners"],
+  "comment": "Commits or code reviews: which skill would you build first? Extra tip: if your new skill doesn't show up in Claude Code, run /reload-skills, then check the list with /skills."
+}

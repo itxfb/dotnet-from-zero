@@ -1906,5 +1906,20 @@
     },
     "playlist": "UExiU2tSbmhaNkU2SS5GNjNDRDREMDQxOThCMDQ2",
     "comment": "Ugw1zzR-k6XEO--K1Xd4AaABAg"
+  },
+  "skills-day01": {
+    "videoId": "GalenHoi2us",
+    "date": "2026-12-22",
+    "channel": "Adventure of Career",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false
+    },
+    "playlist": "UExmUUJSNkJTWTItYy41NkI0NEY2RDEwNTU3Q0M2",
+    "comment": "Ugwt40MjlGbrC8aHV594AaABAg"
   }
 }

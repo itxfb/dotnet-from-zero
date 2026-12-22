@@ -1,0 +1,38 @@
+{
+  "id": "skills-day02",
+  "series": "AGENT SKILLS",
+  "day": 2,
+  "title": "Fix a Skill That Never Triggers",
+  "next": {
+    "day": 3,
+    "title": "Bundle a Script Inside a Skill"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 122},
+  "pronounce": {"SKILL.md": "skill dot M D"},
+  "keywords": {"skill": "dotnet", "description": "api"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.24, "colonGap": 0.3, "lineGap": 0.3, "sceneGap": 0.45, "sceneLead": 0.3, "tail": 1.0},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Your skill never runs? Fix one line.", "cues": {"hookW": "never", "fixW": "Fix"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "why", "text": "Claude picks skills by their description.", "cues": {"descW": "description"}},
+      {"id": "bad", "text": "Git helper is too vague.", "cues": {"vagueW": "vague"}},
+      {"id": "miss", "text": "Ask it to save my work: skill skipped.", "cues": {"askW": "Ask", "skipW": "skipped"}},
+      {"id": "what", "text": "So say what it does.", "cues": {"whatW": "say"}},
+      {"id": "when", "text": "Then when to use it, in your own words.", "cues": {"whenW": "when"}},
+      {"id": "again", "text": "Ask again, and the skill loads.", "cues": {"againW": "again", "loadW": "loads"}},
+      {"id": "check", "text": "Still skipped? Ask: what skills are available?", "cues": {"checkW": "Still", "listW": "what"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "The description is your skill's trigger.", "cues": {"tkW": "description"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Auto-trigger or slash command: which do you use? Comment!", "cues": {"qW": "Auto-trigger"}},
+      {"id": "bye", "text": "Follow for Day 3: Bundle a Script Inside a Skill!", "cues": {"end": "Follow", "plug": "Bundle"}}
+    ]}
+  ]
+}

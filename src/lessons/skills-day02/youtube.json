@@ -1,0 +1,6 @@
+{
+  "title": "Claude Code Skill Not Triggering? Fix This Line",
+  "description": "Your skill is there, but Claude keeps skipping it? Check the description.\n\n✅ Why a vague description gets skipped\n✅ Say what the skill does and when to use it\n✅ Ask \"What skills are available?\" to check it\n\nDay 2 of Agent Skills. Next: Bundle a Script Inside a Skill.\nFollow for a new short every day!\n\n#shorts #claudecode #claude #agentskills #aiagents #aicoding #coding #ai",
+  "tags": ["claude code skill not triggering", "claude skill not working", "SKILL.md description", "claude code skills", "agent skills", "how to write SKILL.md", "claude code skills tutorial", "claude skills for beginners", "fix claude code skill", "claude code tutorial", "ai agent skills", "ai coding for beginners"],
+  "comment": "Auto-trigger or /command: which do you use? Extra tip: put the main use case first in the description, because long descriptions get cut off in Claude Code's skill list."
+}

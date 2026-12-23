@@ -1,0 +1,37 @@
+{
+  "id": "skills-day04",
+  "series": "AGENT SKILLS",
+  "day": 4,
+  "title": "Split a Long Skill into Reference Files",
+  "next": {
+    "day": 5,
+    "title": "Feed Your Live Git Diff into a Skill"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 124},
+  "pronounce": {"SKILL.md": "skill dot M D", "sql.md": "sequel dot M D", "SQL": "sequel", "/team-review": "slash team review"},
+  "keywords": {"skill": "dotnet", "SKILL.md": "csharp", "sql.md": "api", "/team-review": "csharp"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.24, "colonGap": 0.3, "lineGap": 0.3, "sceneGap": 0.45, "sceneLead": 0.3, "tail": 1.0},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Your SKILL.md is getting way too long.", "cues": {"hookW": "long"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "why", "text": "When it runs, the whole file loads.", "cues": {"whyW": "whole"}},
+      {"id": "move", "text": "So move the SQL rules into sql.md.", "cues": {"moveW": "move", "fileW": "sql.md"}},
+      {"id": "link", "text": "In SKILL.md, link it and say when to read it.", "cues": {"mdW": "SKILL.md", "linkW": "link", "whenW": "when"}},
+      {"id": "run", "text": "Now type /team-review.", "cues": {"runW": "type"}},
+      {"id": "out", "text": "SQL changed? Claude opens sql.md.", "cues": {"outW": "SQL", "openW": "opens"}},
+      {"id": "skip", "text": "No SQL? It can skip that file.", "cues": {"skipW": "skip"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Keep SKILL.md short, and link the details.", "cues": {"tkW": "short"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "API docs or style rules: which would you split first? Comment!", "cues": {"qW": "API"}},
+      {"id": "bye", "text": "Follow for Day 5: Feed Your Live Git Diff into a Skill!", "cues": {"end": "Follow", "plug": "Feed"}}
+    ]}
+  ]
+}

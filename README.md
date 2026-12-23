@@ -198,6 +198,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `skills-day01` | Write Your First SKILL.md | 32.9 s |
 | `skills-day02` | Fix a Skill That Never Triggers | 33.0 s |
 | `skills-day03` | Bundle a Script Inside a Skill | 30.7 s |
+| `skills-day04` | Split a Long Skill into Reference Files | 33.8 s |
 
 ## Make the next lesson (Day 4)
 

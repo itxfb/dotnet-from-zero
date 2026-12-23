@@ -1,0 +1,6 @@
+{
+  "title": "SKILL.md Too Long? Split It Into Reference Files",
+  "description": "Your SKILL.md keeps growing? Move the details out.\n\n✅ Put SQL rules in their own sql.md file\n✅ Link it from SKILL.md and say when to read it\n✅ Claude can open it only when the task needs it\n\nDay 4 of Agent Skills. Next: Feed Your Live Git Diff into a Skill.\nFollow for a new short every day!\n\n#shorts #claudecode #claudeskills #agentskills #aiagents #aicoding #coding #ai",
+  "tags": ["SKILL.md", "claude code skills", "agent skills", "claude skills reference files", "split SKILL.md into files", "SKILL.md too long", "progressive disclosure claude", "how to write SKILL.md", "claude code skills tutorial", "claude skills for beginners", "claude code tutorial", "ai coding for beginners"],
+  "comment": "API docs or style rules: which would you split first? Extra tip: the Claude Code docs suggest keeping SKILL.md under 500 lines and moving detailed reference material into separate files."
+}

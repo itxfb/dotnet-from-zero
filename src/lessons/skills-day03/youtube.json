@@ -1,0 +1,6 @@
+{
+  "title": "Claude Code Skills Can Run Scripts. Here's How",
+  "description": "Your skill can run a real script, not just follow instructions.\n\n✅ Add a scripts folder inside your skill\n✅ Point to it from SKILL.md with ${CLAUDE_SKILL_DIR}\n✅ List every TODO with one /find-todos command\n\nDay 3 of Agent Skills. Next: Split a Long Skill into Reference Files.\nFollow for a new short every day!\n\n#shorts #claudecode #claude #agentskills #aiagents #aicoding #coding #ai",
+  "tags": ["claude code skills", "claude code skill scripts", "agent skills", "SKILL.md", "CLAUDE_SKILL_DIR", "how to write SKILL.md", "claude code skills tutorial", "claude skills for beginners", "run script from claude skill", "claude code tutorial", "ai agent skills", "ai coding for beginners"],
+  "comment": "Bash or Python: which would you bundle? Extra tip: git grep only searches files Git tracks, so add --untracked if you want TODOs in brand-new files too."
+}

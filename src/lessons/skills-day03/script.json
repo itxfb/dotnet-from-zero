@@ -1,0 +1,37 @@
+{
+  "id": "skills-day03",
+  "series": "AGENT SKILLS",
+  "day": 3,
+  "title": "Bundle a Script Inside a Skill",
+  "next": {
+    "day": 4,
+    "title": "Split a Long Skill into Reference Files"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 123},
+  "pronounce": {"SKILL.md": "skill dot M D", "todos.sh": "to-dos dot S H", "TODOs": "to-dos", "/find-todos": "slash find to-dos"},
+  "keywords": {"skill": "dotnet", "script": "csharp", "SKILL.md": "csharp", "/find-todos": "csharp"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.24, "colonGap": 0.3, "lineGap": 0.3, "sceneGap": 0.45, "sceneLead": 0.3, "tail": 1.0},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Make your skill run a real script.", "cues": {"hookW": "run", "scriptW": "script"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "folder", "text": "Inside the skill, add a scripts folder.", "cues": {"folderW": "scripts"}},
+      {"id": "file", "text": "todos.sh uses git to find TODOs.", "cues": {"fileW": "todos.sh", "gitW": "git"}},
+      {"id": "tell", "text": "In SKILL.md, tell Claude to run it.", "cues": {"mdW": "SKILL.md", "tellW": "tell"}},
+      {"id": "var", "text": "This variable points to your skill's folder.", "cues": {"varW": "variable"}},
+      {"id": "run", "text": "Now type /find-todos.", "cues": {"runW": "type"}},
+      {"id": "out", "text": "Claude runs the script and reads the output.", "cues": {"outW": "runs", "readW": "output"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Exact steps belong in a script.", "cues": {"tkW": "Exact"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Bash or Python: which would you bundle? Comment!", "cues": {"qW": "Bash"}},
+      {"id": "bye", "text": "Follow for Day 4: Split a Long Skill into Reference Files!", "cues": {"end": "Follow", "plug": "Split"}}
+    ]}
+  ]
+}

@@ -199,6 +199,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `skills-day02` | Fix a Skill That Never Triggers | 33.0 s |
 | `skills-day03` | Bundle a Script Inside a Skill | 30.7 s |
 | `skills-day04` | Split a Long Skill into Reference Files | 33.8 s |
+| `skills-day05` | Feed Your Live Git Diff into a Skill | 33.9 s |
 
 ## Make the next lesson (Day 4)
 

@@ -1,0 +1,39 @@
+{
+  "id": "skills-day05",
+  "series": "AGENT SKILLS",
+  "day": 5,
+  "title": "Feed Your Live Git Diff into a Skill",
+  "next": {
+    "day": 6,
+    "title": "Lock a Risky Skill to Manual Runs"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 125},
+  "pronounce": {"SKILL.md": "skill dot M D", "/team-review": "slash team review", "allowed-tools": "allowed tools"},
+  "keywords": {"skill": "dotnet", "diff": "api", "SKILL.md": "csharp", "/team-review": "csharp", "allowed-tools": "csharp"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.24, "colonGap": 0.3, "lineGap": 0.3, "sceneGap": 0.45, "sceneLead": 0.3, "tail": 1.0},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop pasting your diff into the chat.", "cues": {"hookW": "diff"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "add", "text": "Add this line to your review skill.", "cues": {"addW": "Add"}},
+      {"id": "what", "text": "It shows your uncommitted edits.", "cues": {"whatW": "uncommitted"}},
+      {"id": "bang", "text": "The exclamation mark runs the command first.", "cues": {"bangW": "exclamation", "firstW": "first"}},
+      {"id": "swap", "text": "Claude gets your real diff in its place.", "cues": {"swapW": "gets", "realW": "real"}},
+      {"id": "allow", "text": "Then pre-approve it with allowed-tools.", "cues": {"allowW": "pre-approve"}},
+      {"id": "run", "text": "Now type /team-review.", "cues": {"runW": "type"}},
+      {"id": "out", "text": "It spots the bug you just wrote.", "cues": {"outW": "spots"}},
+      {"id": "fresh", "text": "Edit again, and the next run sees it.", "cues": {"freshW": "next"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Use it to put live data in any skill.", "cues": {"tkW": "live"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Git status or git log: which would you add next? Comment!", "cues": {"qW": "status"}},
+      {"id": "bye", "text": "Follow for Day 6: Lock a Risky Skill to Manual Runs!", "cues": {"end": "Follow", "plug": "Lock"}}
+    ]}
+  ]
+}

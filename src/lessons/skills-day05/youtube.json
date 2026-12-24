@@ -1,0 +1,6 @@
+{
+  "title": "Claude Code Skills: Stop Pasting Your Git Diff",
+  "description": "One line in SKILL.md hands Claude your live diff.\n\n✅ Add !`git diff HEAD` to your review skill\n✅ The command runs first and its output takes that line's place\n✅ Pre-approve it with allowed-tools\n\nDay 5 of Agent Skills. Next: Lock a Risky Skill to Manual Runs.\nFollow for a new short every day!\n\n#shorts #claudecode #claudeskills #agentskills #aicoding #git #developertools #aitools",
+  "tags": ["claude code skills", "SKILL.md", "git diff claude code", "claude code dynamic context injection", "agent skills", "claude code code review skill", "allowed-tools claude code", "how to write SKILL.md", "claude skills tutorial", "claude code for beginners", "ai code review", "ai coding tutorial"],
+  "comment": "Git status or git log: which would you add next? Extra tip: git diff HEAD skips brand-new untracked files, so add !`git status --short` to list them too."
+}

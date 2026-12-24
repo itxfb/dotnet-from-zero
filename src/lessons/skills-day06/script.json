@@ -1,0 +1,37 @@
+{
+  "id": "skills-day06",
+  "series": "AGENT SKILLS",
+  "day": 6,
+  "title": "Lock a Risky Skill to Manual Runs",
+  "next": {
+    "day": 7,
+    "title": "Audit a Downloaded Skill Before Use"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 126},
+  "pronounce": {"SKILL.md": "skill dot M D", "/deploy": "slash deploy", "disable-model-invocation": "disable model invocation"},
+  "keywords": {"skill": "dotnet", "deploy": "api", "SKILL.md": "csharp", "/deploy": "csharp", "disable-model-invocation": "csharp"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.24, "colonGap": 0.3, "lineGap": 0.3, "sceneGap": 0.45, "sceneLead": 0.3, "tail": 1.0},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Don't let Claude deploy on a hunch.", "cues": {"hookW": "deploy"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "risk", "text": "This skill ships your app to production.", "cues": {"riskW": "ships"}},
+      {"id": "auto", "text": "By default, Claude can start it on its own.", "cues": {"autoW": "default"}},
+      {"id": "add", "text": "In Claude Code, add disable-model-invocation: true.", "cues": {"addW": "add"}},
+      {"id": "ship", "text": "Now just say, ship it.", "cues": {"shipW": "ship"}},
+      {"id": "no", "text": "Claude can't launch the skill itself.", "cues": {"noW": "launch"}},
+      {"id": "type", "text": "But type /deploy, and it runs.", "cues": {"typeW": "type", "runsW": "runs"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Risky side effects? You pull the trigger.", "cues": {"tkW": "trigger"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Deploy or commit: which would you lock first? Comment!", "cues": {"qW": "commit"}},
+      {"id": "bye", "text": "Follow for Day 7: Audit a Downloaded Skill Before Use!", "cues": {"end": "Follow", "plug": "Audit"}}
+    ]}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Claude Code Skills: One Line Locks Your Risky Deploy",
+  "description": "Should Claude decide when to deploy? One line in SKILL.md leaves that to you.\n\n✅ Add disable-model-invocation: true to a risky skill\n✅ Saying \"ship it\" no longer lets Claude launch that skill on its own\n✅ Type /deploy when you want it to run\n\nDay 6 of Agent Skills. Next: Audit a Downloaded Skill Before Use.\nFollow for a new short every day!\n\n#shorts #claudecode #claudeskills #agentskills #aicoding #aiagents #developertools #aitools",
+  "tags": ["claude code skills", "disable-model-invocation", "SKILL.md", "claude code manual skill", "stop claude running skill automatically", "claude code deploy skill", "claude code slash commands", "agent skills tutorial", "how to write SKILL.md", "claude code safety", "claude code for beginners", "ai coding agent"],
+  "comment": "Deploy or commit: which would you lock first? Extra tip: this locks the skill, not your script. Add an ask rule for Bash(./deploy.sh *) in settings.json so Claude has to check with you before running it."
+}

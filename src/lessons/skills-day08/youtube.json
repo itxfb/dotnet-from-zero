@@ -1,0 +1,6 @@
+{
+  "title": "Agent Skills: One SKILL.md for Claude, Codex and Copilot",
+  "description": "Stop copying skills between your AI agents.\n\n✅ Which skills folder Codex, Copilot and Claude Code read\n✅ Keep one real copy in .agents/skills and symlink it for Claude Code\n✅ Why Claude-only extras may not work in other agents\n\nDay 8 of Agent Skills. Next: Serve Skills from Your MCP Server.\nFollow for a new short every day!\n\n#shorts #agentskills #claudecode #codex #githubcopilot #aiagents #aicoding #coding",
+  "tags": ["agent skills", "SKILL.md", "claude code skills", "codex skills", "github copilot skills", ".agents/skills", "share skills between ai agents", "claude code symlink skills", "use claude skills in codex", "cross agent skills", "agent skills tutorial", "ai coding agents for beginners"],
+  "comment": "Codex or Copilot: which do you use? Extra tip for Windows: ln -s may not make a real link there. In Command Prompt with Developer Mode on, use mklink /D with the same folders (link path first, then target)."
+}

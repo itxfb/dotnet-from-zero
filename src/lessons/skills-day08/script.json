@@ -1,0 +1,37 @@
+{
+  "id": "skills-day08",
+  "series": "AGENT SKILLS",
+  "day": 8,
+  "title": "Use One Skill Across Different Agents",
+  "next": {
+    "day": 9,
+    "title": "Serve Skills from Your MCP Server"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 128},
+  "pronounce": {".agents/skills": "dot agents skills", ".claude/skills": "dot claude skills", "MCP": "M C P"},
+  "keywords": {"skill": "dotnet", "codex": "csharp", "copilot": "csharp", "claude": "csharp", ".agents/skills": "api", ".claude/skills": "api"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.24, "colonGap": 0.3, "lineGap": 0.26, "sceneGap": 0.4, "sceneLead": 0.3, "tail": 1.0},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop copying skills between your AI agents.", "cues": {"hookW": "copying"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "shared", "text": "Codex and Copilot read .agents/skills.", "cues": {"codexW": "Codex", "sharedW": ".agents/skills"}},
+      {"id": "claude", "text": "Claude Code still reads .claude/skills.", "cues": {"claudeW": "Claude"}},
+      {"id": "move", "text": "So move your commit skill to the shared folder.", "cues": {"moveW": "move"}},
+      {"id": "link", "text": "Then link it back for Claude.", "cues": {"linkW": "link"}},
+      {"id": "one", "text": "One real file. Edit it once, all three see it.", "cues": {"oneW": "One", "threeW": "three"}},
+      {"id": "plain", "text": "Keep it plain: Claude-only extras may not work elsewhere.", "cues": {"plainW": "plain", "extraW": "extras"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Keep one copy, and link the rest.", "cues": {"tkW": "link"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Codex or Copilot: which do you use? Comment!", "cues": {"qW": "Copilot"}},
+      {"id": "bye", "text": "Follow for Day 9: Serve Skills from Your MCP Server!", "cues": {"end": "Follow", "plug": "Serve"}}
+    ]}
+  ]
+}

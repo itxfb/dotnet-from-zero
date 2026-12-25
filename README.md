@@ -201,6 +201,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `skills-day04` | Split a Long Skill into Reference Files | 33.8 s |
 | `skills-day05` | Feed Your Live Git Diff into a Skill | 33.9 s |
 | `skills-day06` | Lock a Risky Skill to Manual Runs | 31.4 s |
+| `skills-day07` | Audit a Downloaded Skill Before Use | 32.1 s |
 
 ## Make the next lesson (Day 4)
 

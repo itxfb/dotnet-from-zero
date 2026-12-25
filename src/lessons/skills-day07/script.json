@@ -1,0 +1,37 @@
+{
+  "id": "skills-day07",
+  "series": "AGENT SKILLS",
+  "day": 7,
+  "title": "Audit a Downloaded Skill Before Use",
+  "next": {
+    "day": 8,
+    "title": "Use One Skill Across Different Agents"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 127},
+  "pronounce": {".env": "dot env", "allowed-tools": "allowed tools"},
+  "keywords": {"skill": "dotnet", "grep": "csharp", "allowed-tools": "csharp", "hooks": "csharp", "curl": "api", ".env": "api"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.24, "colonGap": 0.3, "lineGap": 0.26, "sceneGap": 0.4, "sceneLead": 0.3, "tail": 1.0},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "This downloaded skill can leak your secrets.", "cues": {"hookW": "leak"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "keep", "text": "Check it before Claude ever loads it.", "cues": {"keepW": "before"}},
+      {"id": "look", "text": "Search for allowed-tools, hooks, auto-run commands, and curl.", "cues": {"toolsW": "allowed-tools", "hooksW": "hooks", "autoW": "auto-run", "curlW": "curl"}},
+      {"id": "run", "text": "Run this grep inside its folder.", "cues": {"runW": "grep"}},
+      {"id": "six", "text": "Line six sends your .env file out.", "cues": {"sixW": "six"}},
+      {"id": "four", "text": "And line four lets it, without asking.", "cues": {"fourW": "four"}},
+      {"id": "no", "text": "Can't explain a line? Don't install it.", "cues": {"noW": "install"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Grep finds clues. You still read every file.", "cues": {"tkW": "read"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Scripts or hooks: which worries you more? Comment!", "cues": {"qW": "hooks"}},
+      {"id": "bye", "text": "Follow for Day 8: Use One Skill Across Different Agents!", "cues": {"end": "Follow", "plug": "Use"}}
+    ]}
+  ]
+}

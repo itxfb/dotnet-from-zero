@@ -1,0 +1,6 @@
+{
+  "title": "Claude Code Skills: Audit Downloads Before They Leak .env",
+  "description": "A downloaded skill can run a command before Claude even reads it.\n\n✅ One grep to flag risky lines in a skill folder\n✅ Why allowed-tools and ! commands deserve a close look\n✅ Why a clean grep still is not proof: read every file\n\nDay 7 of Agent Skills. Next: Use One Skill Across Different Agents.\nFollow for a new short every day!\n\n#shorts #claudecode #claudeskills #agentskills #aisecurity #aiagents #aicoding #devtools",
+  "tags": ["claude code skills", "audit claude skills", "are claude skills safe", "SKILL.md", "allowed-tools", "agent skills security", "download claude code skills", "claude code security", "prompt injection skills", "agent skills tutorial", "claude code for beginners", "ai agent security"],
+  "comment": "Scripts or hooks: which worries you more? Extra tip: set \"disableSkillShellExecution\": true in settings.json to stop ! commands in your user, project and plugin skills from running."
+}

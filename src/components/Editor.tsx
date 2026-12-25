@@ -153,6 +153,7 @@ export const Editor: React.FC<{
   termHeight?: number;
   command?: string;
   lang?: string;
+  outputSize?: number;
 }> = (p) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -473,7 +474,7 @@ export const Editor: React.FC<{
                 position: 'absolute',
                 left: 34,
                 top: 108,
-                fontSize: 44,
+                fontSize: p.outputSize ?? 44,
                 fontWeight: 700,
                 color: C.paper,
                 opacity: Math.min(1, outPop * 1.5),

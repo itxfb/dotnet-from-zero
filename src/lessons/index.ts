@@ -253,6 +253,8 @@ import {SkillsDay05} from './skills-day05/SkillsDay05';
 import skillsDay05Timeline from './skills-day05/timeline.json';
 import {SkillsDay06} from './skills-day06/SkillsDay06';
 import skillsDay06Timeline from './skills-day06/timeline.json';
+import {SkillsDay07} from './skills-day07/SkillsDay07';
+import skillsDay07Timeline from './skills-day07/timeline.json';
 
 /**
  * Lesson registry. To add a lesson: create src/lessons/dayNN/{script.json, DayNN.tsx},
@@ -389,6 +391,7 @@ export const LESSONS: Lesson[] = [
   lesson('skills-day04', skillsDay04Timeline, SkillsDay04),
   lesson('skills-day05', skillsDay05Timeline, SkillsDay05),
   lesson('skills-day06', skillsDay06Timeline, SkillsDay06),
+  lesson('skills-day07', skillsDay07Timeline, SkillsDay07),
 ];
 
 export const lessonVideo = (l: Lesson): React.FC => {

@@ -204,6 +204,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `skills-day07` | Audit a Downloaded Skill Before Use | 32.1 s |
 | `skills-day08` | Use One Skill Across Different Agents | 33.7 s |
 | `skills-day09` | Serve Skills from Your MCP Server | 30.6 s |
+| `skills-day10` | Test a Skill with Evals | 33.5 s |
 
 ## Make the next lesson (Day 4)
 

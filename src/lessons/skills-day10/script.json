@@ -1,0 +1,38 @@
+{
+  "id": "skills-day10",
+  "series": "AGENT SKILLS",
+  "day": 10,
+  "title": "Test a Skill with Evals",
+  "next": {
+    "day": 1,
+    "title": "Tell Your Agent to Keep Diffs Small"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 130},
+  "pronounce": {"evals/evals.json": "evals slash evals dot jason", "skill-creator": "skill creator", "PRs": "P Rs"},
+  "keywords": {"skill": "dotnet", "evals/evals.json": "csharp", "skill-creator": "api", "PRs": "api"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.24, "colonGap": 0.3, "lineGap": 0.26, "sceneGap": 0.4, "sceneLead": 0.3, "tail": 1.0},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Does your skill actually work? Prove it.", "cues": {"hookW": "actually"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "file", "text": "In the skill folder, add evals/evals.json.", "cues": {"fileW": "add"}},
+      {"id": "prompt", "text": "Write a prompt you'd really type.", "cues": {"promptW": "prompt"}},
+      {"id": "checks", "text": "Then list what a good answer must do.", "cues": {"checksW": "list"}},
+      {"id": "install", "text": "Install Anthropic's skill-creator plugin.", "cues": {"installW": "Install"}},
+      {"id": "ask", "text": "Ask it to evaluate your skill.", "cues": {"askW": "Ask"}},
+      {"id": "runs", "text": "It runs your prompt with the skill, and without.", "cues": {"runW": "runs"}},
+      {"id": "result", "text": "In this example, only the skill passes both checks.", "cues": {"onlyW": "only", "passW": "passes"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Same score both ways? Then fix your skill.", "cues": {"tkW": "Same", "fixW": "fix"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Prompts or checks: which is harder to write? Comment!", "cues": {"qW": "checks"}},
+      {"id": "bye", "text": "Follow for the new series: Reviewable AI PRs!", "cues": {"end": "Follow", "plug": "Reviewable"}}
+    ]}
+  ]
+}

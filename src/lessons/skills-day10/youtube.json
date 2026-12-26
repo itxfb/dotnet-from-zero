@@ -1,0 +1,6 @@
+{
+  "title": "Agent Skill Evals: Does Your SKILL.md Actually Work?",
+  "description": "Your skill ran. But did it make the answer any better?\n\n✅ Put a test prompt and checks in evals/evals.json\n✅ Run them with Anthropic's skill-creator plugin in Claude Code\n✅ Compare with the skill and without it\n\nStage a change first so the commit prompt has a diff. Scores on screen are an example; yours will vary.\n\nDay 10 of Agent Skills, the series finale. Next: Reviewable AI PRs, starting with Tell Your Agent to Keep Diffs Small.\nFollow for a new short every day!\n\n#shorts #agentskills #claudecode #aiagents #aicoding #ai #coding",
+  "tags": ["agent skills evals", "test a claude skill", "claude code skills", "skill-creator plugin", "SKILL.md tutorial", "evals.json", "how to test agent skills", "claude code tutorial", "ai agent evals", "agent skills tutorial", "claude skill creator", "evaluate ai skills"],
+  "comment": "Prompts or checks: which is harder to write? Extra tip: add a casually worded prompt and an edge case too, because one test prompt can easily mislead you."
+}

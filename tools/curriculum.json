@@ -258,5 +258,25 @@
       "Serve Skills from Your MCP Server",
       "Test a Skill with Evals"
     ]
+  },
+  {
+    "name": "Reviewable AI PRs",
+    "badge": "REVIEWABLE PRS",
+    "prefix": "smallpr-day",
+    "about": "turn giant AI-generated diffs into small pull requests that humans can actually review",
+    "tags": ["AI", "code review", "pull requests", "git", "GitHub", "AI coding", "AI agents", "developer tools"],
+    "hashtags": "#ai #codereview #git #aicoding",
+    "topics": [
+      "Tell Your Agent to Keep Diffs Small",
+      "Split a Big AI Diff into Small Commits",
+      "Make AI Fill In Your PR Template",
+      "Hide Generated Files from PR Diffs",
+      "Fail Oversized PRs with a GitHub Action",
+      "Ship a Big Feature as Stacked PRs",
+      "Rebase a Whole PR Stack in One Command",
+      "Route Risky Files to Human Reviewers",
+      "Flag AI PRs That Weaken Tests",
+      "Auto-Merge Only Low-Risk PRs"
+    ]
   }
 ]

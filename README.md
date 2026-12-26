@@ -203,6 +203,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `skills-day06` | Lock a Risky Skill to Manual Runs | 31.4 s |
 | `skills-day07` | Audit a Downloaded Skill Before Use | 32.1 s |
 | `skills-day08` | Use One Skill Across Different Agents | 33.7 s |
+| `skills-day09` | Serve Skills from Your MCP Server | 30.6 s |
 
 ## Make the next lesson (Day 4)
 

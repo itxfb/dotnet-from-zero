@@ -1,0 +1,37 @@
+{
+  "id": "skills-day09",
+  "series": "AGENT SKILLS",
+  "day": 9,
+  "title": "Serve Skills from Your MCP Server",
+  "next": {
+    "day": 10,
+    "title": "Test a Skill with Evals"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 129},
+  "pronounce": {"FastMCP": "fast M C P", "MCP": "M C P", "HTTP": "H T T P", "/skills": "slash skills"},
+  "keywords": {"skill": "dotnet", "fastmcp": "csharp", "claude": "csharp", "mcp": "api", "/skills": "api"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.24, "colonGap": 0.3, "lineGap": 0.26, "sceneGap": 0.4, "sceneLead": 0.3, "tail": 1.0},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop sending skill folders to your team.", "cues": {"hookW": "sending"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "folder", "text": "Keep your commit skill in a skills folder.", "cues": {"folderW": "folder"}},
+      {"id": "install", "text": "Then install FastMCP.", "cues": {"installW": "install"}},
+      {"id": "point", "text": "Point its skills provider at that folder.", "cues": {"pointW": "provider"}},
+      {"id": "serve", "text": "Serve it over HTTP, and run it.", "cues": {"serveW": "HTTP", "startW": "run"}},
+      {"id": "add", "text": "Now add that server to Claude Code.", "cues": {"addW": "add"}},
+      {"id": "list", "text": "Type /skills, and your commit skill is there.", "cues": {"listW": "/skills", "thereW": "there"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Host the skill once. Your team just connects.", "cues": {"tkW": "once", "connectW": "connects"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Folder or server: where will your skills live? Comment!", "cues": {"qW": "server"}},
+      {"id": "bye", "text": "Follow for Day 10: Test a Skill with Evals!", "cues": {"end": "Follow", "plug": "Test"}}
+    ]}
+  ]
+}

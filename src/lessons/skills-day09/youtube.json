@@ -1,0 +1,6 @@
+{
+  "title": "MCP Server Skills: Stop Sending Skill Folders to Your Team",
+  "description": "Serve a SKILL.md from your own MCP server, and Claude Code picks it up.\n\n✅ Point FastMCP's SkillsDirectoryProvider at your skills folder\n✅ Serve it over HTTP and add it with claude mcp add\n✅ Find it in Claude Code as team:commit-message\n\nNeeds FastMCP 4.2+ and Claude Code 2.1.331+. The demo runs on localhost; host it where teammates can reach it to share.\n\nDay 9 of Agent Skills. Next: Test a Skill with Evals.\nFollow for a new short every day!\n\n#shorts #agentskills #mcp #claudecode #aiagents #aicoding #python",
+  "tags": ["mcp server skills", "agent skills", "skills over mcp", "serve skills from mcp server", "SKILL.md", "fastmcp skills", "fastmcp tutorial", "claude code mcp skills", "claude mcp add http", "share claude code skills with team", "mcp server tutorial python", "agent skills tutorial"],
+  "comment": "Folder or server: where will your skills live? Extra tip: on Claude Team or Enterprise, MCP skills may be off until your org turns them on. Only add servers you trust, since skills can tell Claude to run code."
+}

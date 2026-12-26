@@ -2026,5 +2026,20 @@
     },
     "playlist": "UExmUUJSNkJTWTItYy5DQUNERDQ2NkIzRUQxNTY1",
     "comment": "UgwODh-c573tD7wY77p4AaABAg"
+  },
+  "skills-day09": {
+    "videoId": "6bn2ATKQV7A",
+    "date": "2026-12-26",
+    "channel": "Adventure of Career",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false
+    },
+    "playlist": "UExmUUJSNkJTWTItYy45NDk1REZENzhEMzU5MDQz",
+    "comment": "UgzCzqj4KMV6kQuEHyF4AaABAg"
   }
 }

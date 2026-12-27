@@ -1,0 +1,38 @@
+{
+  "id": "smallpr-day01",
+  "series": "REVIEWABLE PRS",
+  "day": 1,
+  "title": "Tell Your Agent to Keep Diffs Small",
+  "next": {
+    "day": 2,
+    "title": "Split a Big AI Diff into Small Commits"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 131},
+  "pronounce": {"AGENTS.md": "agents dot M D", "--shortstat": "short stat", "PRs": "P Rs"},
+  "keywords": {"AGENTS.md": "csharp", "git": "api", "diff": "dotnet", "--shortstat": "api", "PRs": "api"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.24, "sceneGap": 0.36, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Giant AI diffs? Nobody really reviews those.", "cues": {"hookW": "Nobody"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "file", "text": "Add this to AGENTS.md in your repo.", "cues": {"fileW": "Add"}},
+      {"id": "task", "text": "One task per change.", "cues": {"taskW": "One"}},
+      {"id": "size", "text": "Stay under 200 changed lines.", "cues": {"sizeW": "Stay"}},
+      {"id": "extra", "text": "No surprise refactors or reformatting.", "cues": {"refW": "refactors", "fmtW": "reformatting"}},
+      {"id": "split", "text": "Too big? Stop and propose a split.", "cues": {"splitW": "Too"}},
+      {"id": "check", "text": "Rules can be missed, so check: git diff --shortstat.", "cues": {"checkW": "check", "runW": "git"}},
+      {"id": "result", "text": "Here, just two files. You can read that.", "cues": {"twoW": "two", "readW": "read"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Small diffs get read. Giant ones get skimmed.", "cues": {"tkW": "Small", "bigW": "Giant"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Files or lines: which would you limit? Comment!", "cues": {"qW": "Files"}},
+      {"id": "bye", "text": "Follow for Day 2: Split a Big AI Diff into Small Commits!", "cues": {"end": "Follow", "plug": "Split"}}
+    ]}
+  ]
+}

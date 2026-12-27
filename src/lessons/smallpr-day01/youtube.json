@@ -1,0 +1,6 @@
+{
+  "title": "Giant AI Diffs? Tell Your Coding Agent to Keep Them Small",
+  "description": "A huge AI diff is hard to review. Ask for a small one before the agent starts.\n\n✅ Copy 5 diff-size rules into AGENTS.md\n✅ Have the agent propose a split when a change is too big\n✅ Check the size with git diff --shortstat\n\nRules guide the agent but do not guarantee the result. The numbers on screen are an example. Claude Code reads AGENTS.md in recent versions when there is no CLAUDE.md; otherwise add @AGENTS.md to your CLAUDE.md.\n\nDay 1 of Reviewable AI PRs. Next: Split a Big AI Diff into Small Commits.\nFollow for a new short every day!\n\n#shorts #aicoding #codereview #aiagents #claudecode #git #programming",
+  "tags": ["keep ai diffs small", "ai code review", "AGENTS.md tutorial", "review ai generated code", "small pull requests", "ai pull request review", "git diff shortstat", "coding agent rules", "claude code tips", "AGENTS.md example", "ai coding agent", "how to review ai code"],
+  "comment": "Files or lines: which would you limit? Extra tip: git diff --shortstat skips brand-new untracked files. Run git add -N . first so they get counted too."
+}

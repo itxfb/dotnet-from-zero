@@ -2071,5 +2071,35 @@
     },
     "playlist": "UExVUnF2WVdCV3F5US41NkI0NEY2RDEwNTU3Q0M2",
     "comment": "Ugw954AJGXoJsvFSTRV4AaABAg"
+  },
+  "refactor-day-all": {
+    "videoId": "ox8CiRBef4M",
+    "date": "2026-12-27",
+    "channel": "Adventure of Career",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false
+    },
+    "playlist": "UExiU2tSbmhaNkU2SS40NzZCMERDMjVEN0RFRThB",
+    "comment": "UgwYn3oe5IMfew-D5v14AaABAg"
+  },
+  "skills-day-all": {
+    "videoId": "ma_QfOEmE6E",
+    "date": "2026-12-27",
+    "channel": "Adventure of Career",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false
+    },
+    "playlist": "UExmUUJSNkJTWTItYy40NzZCMERDMjVEN0RFRThB",
+    "comment": "UgzuCcCL4Ep_l4x-gNh4AaABAg"
   }
 }

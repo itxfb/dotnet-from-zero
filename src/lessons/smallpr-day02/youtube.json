@@ -1,0 +1,6 @@
+{
+  "title": "Split a Giant AI Diff Into Commits You Can Actually Review",
+  "description": "One giant AI diff? Turn it into small commits before anyone has to review it.\n\n✅ Use git add -N . so new files show up\n✅ Pick changes one hunk at a time with git add -p\n✅ Commit the rename, bug fix and feature separately\n\nThe commit hashes on screen are an example.\n\nDay 2 of Reviewable AI PRs. Next: Make AI Fill In Your PR Template.\nFollow for a new short every day!\n\n#shorts #git #codereview #aicoding #programming #coding #ai",
+  "tags": ["split a big diff into commits", "git add -p tutorial", "git add patch", "small git commits", "review ai generated code", "ai code review", "split pull request", "git for beginners", "stage part of a file git", "git add intent to add", "ai coding agent", "small pull requests"],
+  "comment": "Split by hand or by agent: which is you? Extra tip: if one hunk mixes two changes, press s in git add -p to try splitting it, and run git diff --staged to check your picks before committing."
+}

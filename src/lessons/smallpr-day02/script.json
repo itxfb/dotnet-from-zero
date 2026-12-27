@@ -1,0 +1,37 @@
+{
+  "id": "smallpr-day02",
+  "series": "REVIEWABLE PRS",
+  "day": 2,
+  "title": "Split a Big AI Diff into Small Commits",
+  "next": {
+    "day": 3,
+    "title": "Make AI Fill In Your PR Template"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 132},
+  "pronounce": {"-N": "dash N", "-p": "dash P", "y to": "why to", "n to": "en to", "PR": "P R", "PRs": "P Rs"},
+  "keywords": {"git": "api", "diff": "dotnet", "commit": "csharp", "commits": "csharp", "-N": "api", "-p": "api", "PR": "api"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.24, "sceneGap": 0.36, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Nobody can review one giant AI commit.", "cues": {"hookW": "Nobody"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "new", "text": "First, git add -N, so new files show up.", "cues": {"newW": "git"}},
+      {"id": "patch", "text": "Then git add -p shows one change at a time.", "cues": {"patchW": "git", "oneW": "one"}},
+      {"id": "yn", "text": "Press y to take it, n to skip.", "cues": {"yW": "y", "nW": "n"}},
+      {"id": "one", "text": "Commit just the rename.", "cues": {"commitW": "Commit"}},
+      {"id": "rep", "text": "Repeat for the bug fix, then the coupon.", "cues": {"fixW": "Repeat", "couponW": "then"}},
+      {"id": "log", "text": "Check the log: three commits you can actually review.", "cues": {"runW": "Check", "threeW": "three"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "One commit, one reason.", "cues": {"tkW": "One"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Split by hand or by agent: which is you? Comment!", "cues": {"qW": "hand"}},
+      {"id": "bye", "text": "Follow for Day 3: Make AI Fill In Your PR Template!", "cues": {"end": "Follow", "plug": "Make"}}
+    ]}
+  ]
+}

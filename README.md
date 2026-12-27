@@ -206,6 +206,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `skills-day09` | Serve Skills from Your MCP Server | 30.6 s |
 | `skills-day10` | Test a Skill with Evals | 33.5 s |
 | `smallpr-day01` | Tell Your Agent to Keep Diffs Small | 33.6 s |
+| `smallpr-day02` | Split a Big AI Diff into Small Commits | 30.5 s |
 
 ## Make the next lesson (Day 4)
 

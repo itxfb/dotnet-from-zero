@@ -2116,5 +2116,20 @@
     },
     "playlist": "UExVUnF2WVdCV3F5US4yODlGNEE0NkRGMEEzMEQy",
     "comment": "UgwIcOY085nOVqGWQeJ4AaABAg"
+  },
+  "smallpr-day03": {
+    "videoId": "u3MVXlOU8KE",
+    "date": "2026-12-28",
+    "channel": "Adventure of Career",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false
+    },
+    "playlist": "UExVUnF2WVdCV3F5US4wMTcyMDhGQUE4NTIzM0Y5",
+    "comment": "UgydjSpmZE6bHOR4E0N4AaABAg"
   }
 }

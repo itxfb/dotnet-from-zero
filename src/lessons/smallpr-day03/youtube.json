@@ -1,0 +1,6 @@
+{
+  "title": "PR Template: Make AI Fill It In So Reviewers Stop Guessing",
+  "description": "Still writing pull request descriptions by hand? Let your agent draft them from your PR template.\n\n✅ Add .github/pull_request_template.md with what, why and how to test\n✅ Tell your agent in AGENTS.md to fill it from the real diff\n✅ Open the PR with gh pr create, then verify what it wrote\n\nThe PR text on screen is an example.\n\nDay 3 of Reviewable AI PRs. Next: Hide Generated Files from PR Diffs.\nFollow for a new short every day!\n\n#shorts #github #aicoding #codereview #git #ai #programming",
+  "tags": ["pr template", "github pull request template", "pull_request_template.md", "ai pull request description", "write pr description with ai", "gh pr create", "agents.md", "ai code review", "github for beginners", "review ai generated code", "ai coding agent", "small pull requests"],
+  "comment": "Which gets skipped more: why or testing? Extra tip: merge your PR template into the default branch, so GitHub also pre-fills it for PRs you open in the browser."
+}

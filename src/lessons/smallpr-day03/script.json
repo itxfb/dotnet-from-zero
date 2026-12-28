@@ -1,0 +1,37 @@
+{
+  "id": "smallpr-day03",
+  "series": "REVIEWABLE PRS",
+  "day": 3,
+  "title": "Make AI Fill In Your PR Template",
+  "next": {
+    "day": 4,
+    "title": "Hide Generated Files from PR Diffs"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 133},
+  "pronounce": {"AGENTS.md": "agents dot M D", ".github": "dot git hub", "PR": "P R", "PRs": "P Rs"},
+  "keywords": {"AGENTS.md": "csharp", ".github": "csharp", "diff": "dotnet", "PR": "api", "template": "api"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.24, "sceneGap": 0.36, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop writing PR descriptions by hand.", "cues": {"hookW": "Stop"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "tpl", "text": "First, add a PR template in .github.", "cues": {"tplW": "add"}},
+      {"id": "heads", "text": "Ask three things: what, why, and how to test.", "cues": {"whatW": "what", "whyW": "why", "howW": "how"}},
+      {"id": "rule", "text": "Then in AGENTS.md, tell your agent to fill it.", "cues": {"ruleW": "Then", "fillW": "fill"}},
+      {"id": "real", "text": "Use the real diff, and only tests it ran.", "cues": {"diffW": "Use", "testsW": "only"}},
+      {"id": "open", "text": "Save it, then open the PR with that file.", "cues": {"saveW": "Save", "openW": "open"}},
+      {"id": "view", "text": "Check the PR: every section is filled in.", "cues": {"runW": "Check", "filledW": "filled"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "AI drafts it. You verify it.", "cues": {"tkW": "AI", "youW": "You"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Which gets skipped more: why or testing? Comment!", "cues": {"qW": "why"}},
+      {"id": "bye", "text": "Follow for Day 4: Hide Generated Files from PR Diffs!", "cues": {"end": "Follow", "plug": "Hide"}}
+    ]}
+  ]
+}

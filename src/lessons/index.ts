@@ -265,6 +265,8 @@ import {SmallprDay01} from './smallpr-day01/SmallprDay01';
 import smallprDay01Timeline from './smallpr-day01/timeline.json';
 import {SmallprDay02} from './smallpr-day02/SmallprDay02';
 import smallprDay02Timeline from './smallpr-day02/timeline.json';
+import {SmallprDay03} from './smallpr-day03/SmallprDay03';
+import smallprDay03Timeline from './smallpr-day03/timeline.json';
 
 /**
  * Lesson registry. To add a lesson: create src/lessons/dayNN/{script.json, DayNN.tsx},
@@ -407,6 +409,7 @@ export const LESSONS: Lesson[] = [
   lesson('skills-day10', skillsDay10Timeline, SkillsDay10),
   lesson('smallpr-day01', smallprDay01Timeline, SmallprDay01),
   lesson('smallpr-day02', smallprDay02Timeline, SmallprDay02),
+  lesson('smallpr-day03', smallprDay03Timeline, SmallprDay03),
 ];
 
 export const lessonVideo = (l: Lesson): React.FC => {

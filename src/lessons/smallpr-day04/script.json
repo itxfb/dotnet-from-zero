@@ -1,0 +1,38 @@
+{
+  "id": "smallpr-day04",
+  "series": "REVIEWABLE PRS",
+  "day": 4,
+  "title": "Hide Generated Files from PR Diffs",
+  "next": {
+    "day": 5,
+    "title": "Fail Oversized PRs with a GitHub Action"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 134},
+  "pronounce": {".gitattributes": "dot git attributes", "check-attr": "check atter", "GitHub": "git hub", "PR": "P R", "PRs": "P Rs"},
+  "keywords": {".gitattributes": "csharp", "check-attr": "csharp", "generated": "api", "diffs": "dotnet", "GitHub": "dotnet"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.24, "sceneGap": 0.36, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop scrolling past generated files.", "cues": {"hookW": "Stop"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "gen", "text": "In .gitattributes, mark your generated code folder.", "cues": {"markW": "mark"}},
+      {"id": "snap", "text": "Do the same for test snapshots.", "cues": {"snapW": "same"}},
+      {"id": "run", "text": "Now test it with git check-attr.", "cues": {"runW": "test"}},
+      {"id": "read", "text": "Set means marked. Your real code isn't.", "cues": {"setW": "Set", "realW": "real"}},
+      {"id": "push", "text": "Commit that file and push it.", "cues": {"pushW": "Commit"}},
+      {"id": "view", "text": "Now GitHub collapses those diffs.", "cues": {"viewW": "GitHub", "foldW": "collapses"}},
+      {"id": "load", "text": "Need one? Just click Load diff.", "cues": {"loadW": "click"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Collapse the noise. Review the real code.", "cues": {"tkW": "Collapse", "youW": "Review"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Snapshot diffs: do you read or skip them? Comment!", "cues": {"qW": "read"}},
+      {"id": "bye", "text": "Follow for Day 5: Fail Oversized PRs with a GitHub Action!", "cues": {"end": "Follow", "plug": "Fail"}}
+    ]}
+  ]
+}

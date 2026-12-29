@@ -1,0 +1,6 @@
+{
+  "title": "Hide Generated Files in GitHub PR Diffs With Just 2 Lines",
+  "description": "Still scrolling past generated code to find the real change?\n\n✅ Mark generated folders and snapshot files in .gitattributes\n✅ Check the marks with git check-attr\n✅ GitHub collapses those diffs, and Load diff still opens them\n\nThe file names and PR view on screen are a simplified example.\n\nDay 4 of Reviewable AI PRs. Next: Fail Oversized PRs with a GitHub Action.\nFollow for a new short every day!\n\n#shorts #github #git #codereview #coding #programming #aicoding",
+  "tags": ["hide generated files in pull request", "gitattributes linguist-generated", "github collapse generated files", "gitattributes tutorial", "linguist generated", "github pr diff too large", "load diff github", "git check-attr", "hide snapshot files in pr", "code review tips", "review ai generated code", "small pull requests", "github for beginners"],
+  "comment": "Snapshot diffs: read or skip? Extra tip: a folder pattern needs /** in .gitattributes. src/gen/ alone does not match the files inside it."
+}

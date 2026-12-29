@@ -154,6 +154,7 @@ export const Editor: React.FC<{
   command?: string;
   lang?: string;
   outputSize?: number;
+  commandSize?: number;
 }> = (p) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -465,7 +466,7 @@ export const Editor: React.FC<{
         <div style={{position: 'absolute', left: 34, top: 20, fontFamily: FONT.display, fontSize: 24, color: C.muted, opacity: 0.8}}>Terminal</div>
         {run ? (
           <>
-            <div style={{position: 'absolute', left: 34, top: 62, fontSize: 30, color: C.muted, opacity: ramp(frame, run.at + 4, 4)}}>
+            <div style={{position: 'absolute', left: 34, top: 62, fontSize: p.commandSize ?? 30, color: C.muted, opacity: ramp(frame, run.at + 4, 4)}}>
               <span style={{color: CONCEPT.csharp.main}}>{'> '}</span>
               {p.command ?? 'dotnet run'}
             </div>

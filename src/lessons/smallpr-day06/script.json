@@ -1,0 +1,38 @@
+{
+  "id": "smallpr-day06",
+  "series": "REVIEWABLE PRS",
+  "day": 6,
+  "title": "Ship a Big Feature as Stacked PRs",
+  "next": {
+    "day": 7,
+    "title": "Rebase a Whole PR Stack in One Command"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 136},
+  "pronounce": {"GitHub's": "git hub's", "PR": "P R", "PRs": "P Rs", "API": "A P I", "UI": "U I"},
+  "keywords": {"GitHub's": "dotnet", "PR": "api", "PRs": "api", "stack": "csharp", "layer": "csharp", "API": "dotnet", "UI": "dotnet"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.22, "sceneGap": 0.34, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop shipping AI features as one PR.", "cues": {"hookW": "Stop"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "setup", "text": "Add GitHub's stack extension and start a stack.", "cues": {"instW": "Add", "initW": "start"}},
+      {"id": "db", "text": "Commit only the database files.", "cues": {"dbW": "Commit"}},
+      {"id": "api", "text": "Add a layer for the API and commit it.", "cues": {"apiW": "Add", "apiC": "commit"}},
+      {"id": "ui", "text": "Same again for the UI.", "cues": {"uiW": "Same"}},
+      {"id": "sub", "text": "Submit, and you get three linked PRs.", "cues": {"subW": "Submit", "prsW": "three"}},
+      {"id": "only", "text": "Each one shows only its own layer.", "cues": {"onlyW": "only"}},
+      {"id": "merge", "text": "Review and merge from the bottom up.", "cues": {"mergeW": "merge", "botW": "bottom"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "One big feature, three small reviews.", "cues": {"tkW": "One", "threeW": "three"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Stack by layer or by task? Comment!", "cues": {"qW": "layer"}},
+      {"id": "bye", "text": "Follow for Day 7: Rebase a Whole PR Stack in One Command!", "cues": {"end": "Follow", "plug": "Rebase"}}
+    ]}
+  ]
+}

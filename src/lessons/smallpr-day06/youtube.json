@@ -1,0 +1,6 @@
+{
+  "title": "Stacked PRs on GitHub: Turn 1 Giant AI Diff into 3 Reviews",
+  "description": "Your AI built the whole feature. Don't make someone review it all at once.\n\n✅ Set up GitHub's gh stack extension\n✅ Split database, API and UI changes into stacked branches\n✅ Submit three linked pull requests and merge from the bottom up\n\nThe PR numbers, line counts and terminal output on screen are simplified examples.\n\nDay 6 of Reviewable AI PRs. Next: Rebase a Whole PR Stack in One Command.\nFollow for a new short every day!\n\n#shorts #github #stackedprs #git #codereview #coding #programming #aicoding",
+  "tags": ["stacked prs", "github stacked pull requests", "gh stack", "how to stack pull requests", "gh stack tutorial", "stacked diffs", "split large pull request", "small pull requests", "github for beginners", "git branching tutorial", "review ai generated code", "code review tips", "github cli extension"],
+  "comment": "Stack by layer or by task? Extra tip: you need GitHub CLI 2.90 or later, and the commands assume you start on main with your changes uncommitted in db, api and ui folders."
+}

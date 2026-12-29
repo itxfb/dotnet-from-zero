@@ -209,6 +209,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `smallpr-day02` | Split a Big AI Diff into Small Commits | 30.5 s |
 | `smallpr-day03` | Make AI Fill In Your PR Template | 34.0 s |
 | `smallpr-day04` | Hide Generated Files from PR Diffs | 34.0 s |
+| `smallpr-day05` | Fail Oversized PRs with a GitHub Action | 34.6 s |
 
 ## Make the next lesson (Day 4)
 

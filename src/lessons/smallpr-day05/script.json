@@ -1,0 +1,38 @@
+{
+  "id": "smallpr-day05",
+  "series": "REVIEWABLE PRS",
+  "day": 5,
+  "title": "Fail Oversized PRs with a GitHub Action",
+  "next": {
+    "day": 6,
+    "title": "Ship a Big Feature as Stacked PRs"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 135},
+  "pronounce": {".github/workflows": "dot git hub workflows", "GitHub": "git hub", "PR": "P R", "PRs": "P Rs", "ruleset": "rule set"},
+  "keywords": {".github/workflows": "csharp", "GitHub": "dotnet", "PR": "api", "PRs": "api", "ruleset": "csharp"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.24, "sceneGap": 0.36, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop giant AI PRs before review.", "cues": {"hookW": "Stop"}}
+    ]},
+    {"id": "code", "lines": [
+      {"id": "file", "text": "Add this file to .github/workflows.", "cues": {"fileW": "Add"}},
+      {"id": "on", "text": "It runs on every pull request.", "cues": {"onW": "runs"}},
+      {"id": "count", "text": "GitHub already counts added and deleted lines.", "cues": {"countW": "counts"}},
+      {"id": "sum", "text": "Add them up and print the total.", "cues": {"sumW": "Add"}},
+      {"id": "limit", "text": "Over 200? The last line fails the job.", "cues": {"limW": "Over", "failW": "fails"}},
+      {"id": "run", "text": "So a 412-line PR gets a red X.", "cues": {"runW": "412-line", "redW": "red"}},
+      {"id": "rule", "text": "To block merging, require this check in a ruleset.", "cues": {"ruleW": "block", "reqW": "require"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Small PRs pass. Giant ones get split.", "cues": {"tkW": "Small", "bigW": "Giant"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Your limit: 200 lines or 400? Comment!", "cues": {"qW": "limit"}},
+      {"id": "bye", "text": "Follow for Day 6: Ship a Big Feature as Stacked PRs!", "cues": {"end": "Follow", "plug": "Ship"}}
+    ]}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "title": "GitHub Action PR Size Limit: Stop Giant AI Pull Requests",
+  "description": "A 412-line AI pull request? Let GitHub say no before you review it.\n\n✅ Copy a 12-line workflow that counts added and deleted lines\n✅ Fail the check when a PR is over 200 lines\n✅ Require that check in a ruleset to block merging\n\nThe PR, job log and ruleset view on screen are simplified examples.\n\nDay 5 of Reviewable AI PRs. Next: Ship a Big Feature as Stacked PRs.\nFollow for a new short every day!\n\n#shorts #github #githubactions #codereview #coding #programming #aicoding #devops",
+  "tags": ["github action pr size limit", "fail large pull request", "github actions tutorial", "limit pull request size", "github actions for beginners", "pull request too large", "require status checks github", "github rulesets", "block merge github action", "review ai generated code", "small pull requests", "pr size check", "code review tips"],
+  "comment": "Your limit: 200 lines or 400? Extra tip: this count includes generated files, even ones collapsed in the diff. And on private repos, rulesets need a paid GitHub plan."
+}

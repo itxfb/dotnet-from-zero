@@ -211,6 +211,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `smallpr-day04` | Hide Generated Files from PR Diffs | 34.0 s |
 | `smallpr-day05` | Fail Oversized PRs with a GitHub Action | 34.6 s |
 | `smallpr-day06` | Ship a Big Feature as Stacked PRs | 30.2 s |
+| `smallpr-day07` | Rebase a Whole PR Stack in One Command | 33.7 s |
 
 ## Make the next lesson (Day 4)
 

@@ -1,0 +1,6 @@
+{
+  "title": "Rebase Stacked PRs With 1 Command, Not One Branch at a Time",
+  "description": "Fixed the bottom PR? Don't rebase the rest by hand.\n\n✅ Commit a review fix on the lowest branch\n✅ Run gh stack sync to rebase the stack and push it\n✅ Run it again after the bottom PR is merged\n\nThe PR numbers and terminal output on screen are trimmed examples.\n\nDay 7 of Reviewable AI PRs. Next: Route Risky Files to Human Reviewers.\nFollow for a new short every day!\n\n#shorts #git #github #stackedprs #codereview #coding #programming #aicoding",
+  "tags": ["rebase stacked prs", "gh stack sync", "stacked pull requests", "github stacked prs", "git rebase stacked branches", "how to rebase a pr stack", "gh stack tutorial", "stacked diffs", "git rebase tutorial", "update stacked pull requests", "small pull requests", "code review workflow", "github for beginners"],
+  "comment": "Rebase or merge: which do you use? Extra tip: if gh stack sync hits a conflict, it restores your branches and pushes nothing. Run gh stack rebase to resolve it, then sync again."
+}

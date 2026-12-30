@@ -1,0 +1,38 @@
+{
+  "id": "smallpr-day07",
+  "series": "REVIEWABLE PRS",
+  "day": 7,
+  "title": "Rebase a Whole PR Stack in One Command",
+  "next": {
+    "day": 8,
+    "title": "Route Risky Files to Human Reviewers"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 137},
+  "pronounce": {"gh": "G H", "PR": "P R", "PRs": "P Rs", "API": "A P I", "UI": "U I"},
+  "keywords": {"gh": "dotnet", "sync": "dotnet", "PR": "api", "PRs": "api", "stack": "csharp", "stacked": "csharp", "layer": "csharp", "API": "dotnet", "UI": "dotnet"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.22, "sceneGap": 0.34, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop rebasing stacked PRs one by one.", "cues": {"hookW": "Stop"}}
+    ]},
+    {"id": "code", "holdAfter": 1.1, "lines": [
+      {"id": "review", "text": "Say a reviewer wants a fix in your bottom PR.", "cues": {"revW": "fix"}},
+      {"id": "switch", "text": "Switch to that branch, and commit the fix.", "cues": {"swW": "Switch", "comW": "commit"}},
+      {"id": "behind", "text": "Now the API and UI branches are behind.", "cues": {"apiW": "API", "behW": "behind"}},
+      {"id": "sync", "text": "So run gh stack sync.", "cues": {"syncW": "run"}},
+      {"id": "reb", "text": "It rebases each layer onto the one below,", "cues": {"rebW": "rebases"}},
+      {"id": "push", "text": "then pushes, so every PR is up to date.", "cues": {"pushW": "pushes", "prsW": "every"}},
+      {"id": "merged", "text": "Merged the bottom PR? Run it again.", "cues": {"mergedW": "Merged", "againW": "Run"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Change one layer, then sync the whole stack.", "cues": {"tkW": "Change", "syncAllW": "sync"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Rebase or merge: which do you use? Comment!", "cues": {"qW": "Rebase"}},
+      {"id": "bye", "text": "Follow for Day 8: Route Risky Files to Human Reviewers!", "cues": {"end": "Follow", "plug": "Route"}}
+    ]}
+  ]
+}

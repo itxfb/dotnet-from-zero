@@ -1,0 +1,38 @@
+{
+  "id": "smallpr-day08",
+  "series": "REVIEWABLE PRS",
+  "day": 8,
+  "title": "Route Risky Files to Human Reviewers",
+  "next": {
+    "day": 9,
+    "title": "Flag AI PRs That Weaken Tests"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 138},
+  "pronounce": {"CODEOWNERS": "code owners", ".github": "dot git hub", "PR": "P R", "PRs": "P Rs"},
+  "keywords": {"CODEOWNERS": "csharp", ".github": "csharp", "security": "dotnet", "database": "dotnet", "PR": "api", "PRs": "api", "ruleset": "csharp", "human": "csharp"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.22, "sceneGap": 0.34, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "AI changed your login code. Who checks?", "cues": {"hookW": "AI"}}
+    ]},
+    {"id": "code", "holdAfter": 0.6, "lines": [
+      {"id": "file", "text": "Add a CODEOWNERS file in .github.", "cues": {"fileW": "Add"}},
+      {"id": "auth", "text": "Give the auth folder to your security team,", "cues": {"authW": "auth"}},
+      {"id": "db", "text": "and migrations to your database team.", "cues": {"dbW": "migrations"}},
+      {"id": "guard", "text": "Guard .github too, including this file.", "cues": {"guardW": "Guard"}},
+      {"id": "merge", "text": "Merge that into main.", "cues": {"mergeW": "Merge"}},
+      {"id": "run", "text": "Now a PR touching auth and migrations asks both teams.", "cues": {"runW": "Now", "bothW": "asks"}},
+      {"id": "rule", "text": "To block merging, require Code Owner review in a ruleset.", "cues": {"ruleW": "block", "reqW": "require"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "AI writes it. The right human approves it.", "cues": {"tkW": "AI", "humanW": "right"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Auth or migrations: which worries you more? Comment!", "cues": {"qW": "Auth"}},
+      {"id": "bye", "text": "Follow for Day 9: Flag AI PRs That Weaken Tests!", "cues": {"end": "Follow", "plug": "Flag"}}
+    ]}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "title": "CODEOWNERS: Send Risky AI Code to the Right Human Reviewer",
+  "description": "Your AI agent edited the login code. Make sure the right person sees it.\n\n✅ Copy a CODEOWNERS file for auth, database migrations and .github\n✅ Check which teams a pull request asked to review\n✅ Require Code Owner review in a ruleset to block merging\n\nThe team names, PR number and ruleset view on screen are simplified examples.\n\nDay 8 of Reviewable AI PRs. Next: Flag AI PRs That Weaken Tests.\nFollow for a new short every day!\n\n#shorts #github #codereview #codeowners #aicoding #coding #programming #devops",
+  "tags": ["codeowners", "github codeowners", "codeowners file", "github code owners tutorial", "require review from code owners", "auto assign reviewers github", "github rulesets", "review ai generated code", "protect sensitive files github", "pull request reviewers", "code review workflow", "github for beginners", "ai pull requests"],
+  "comment": "Auth or migrations: which worries you more? Extra tip: each team needs write access to the repo, or it is not requested. Draft PRs ask code owners only once marked ready. Private repos need a paid GitHub plan."
+}

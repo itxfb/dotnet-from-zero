@@ -1,0 +1,6 @@
+{
+  "title": "Auto-Merge Pull Requests, But Only the Low-Risk Ones",
+  "description": "Let docs-only AI pull requests merge themselves, and keep code changes waiting for you.\n\n✅ Copy a small GitHub Actions workflow that turns on auto-merge for docs/ changes\n✅ Turn auto-merge back off when a PR touches anything else\n✅ Allow auto-merge and require status checks before anything lands\n\nThe PR results and settings on screen are simplified examples.\n\nDay 10 of Reviewable AI PRs, the series finale. Next: Overnight Agents, Day 1: Run Your Agent Headless from a Script.\nFollow for a new short every day!\n\n#shorts #github #githubactions #aicoding #codereview #aiagents #devops #programming",
+  "tags": ["github auto merge", "auto merge pull request", "github actions auto merge", "gh pr merge auto", "low risk pull requests", "review ai generated code", "ai pull request workflow", "github actions tutorial", "github rulesets required checks", "auto merge docs changes", "ai coding agents", "code review for beginners"],
+  "comment": "Docs or dependency updates: which would you auto-merge? Extra tip: a PR can edit this workflow too, so give .github/ a code owner and require Code Owner review in your ruleset (Day 8)."
+}

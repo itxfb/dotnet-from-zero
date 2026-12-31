@@ -1,0 +1,37 @@
+{
+  "id": "smallpr-day10",
+  "series": "REVIEWABLE PRS",
+  "day": 10,
+  "title": "Auto-Merge Only Low-Risk PRs",
+  "next": {
+    "day": 1,
+    "title": "Run Your Agent Headless from a Script"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 140},
+  "pronounce": {"PR": "P R", "PRs": "P Rs", "GitHub": "git hub"},
+  "keywords": {"workflow": "csharp", "docs": "dotnet", "Docs": "dotnet", "auto-merge": "csharp", "checks": "csharp", "PR": "api", "PRs": "api", "risky": "api"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.22, "sceneGap": 0.34, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Let safe AI PRs merge themselves.", "cues": {"hookW": "safe"}}
+    ]},
+    {"id": "code", "holdAfter": 0.4, "lines": [
+      {"id": "file", "text": "Add this GitHub workflow.", "cues": {"fileW": "Add"}},
+      {"id": "list", "text": "It lists every changed file.", "cues": {"listW": "lists"}},
+      {"id": "risk", "text": "Anything outside docs turns auto-merge off.", "cues": {"riskW": "Anything", "offW": "turns"}},
+      {"id": "safe", "text": "Only docs? Auto-merge turns on.", "cues": {"safeW": "Only", "onW": "Auto-merge"}},
+      {"id": "run", "text": "A docs PR merges when checks pass. A code PR waits for you.", "cues": {"runW": "docs", "waitW": "code"}},
+      {"id": "rule", "text": "In settings, allow auto-merge and require this job and your tests.", "cues": {"ruleW": "settings", "allowW": "allow", "reqW": "require"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Automate the boring. Review the risky.", "cues": {"tkW": "Automate", "humanW": "Review"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Docs or dependency updates: which would you auto-merge? Comment!", "cues": {"qW": "Docs"}},
+      {"id": "bye", "text": "Follow for the new series: Overnight Agents!", "cues": {"end": "Follow", "plug": "Overnight"}}
+    ]}
+  ]
+}

@@ -278,5 +278,25 @@
       "Flag AI PRs That Weaken Tests",
       "Auto-Merge Only Low-Risk PRs"
     ]
+  },
+  {
+    "name": "Overnight Agents",
+    "badge": "OVERNIGHT AGENTS",
+    "prefix": "overnight-day",
+    "about": "run AI coding agents unattended with scripts, schedules, budgets and morning reports",
+    "tags": ["AI", "background agents", "headless mode", "automation", "AI coding", "AI agents", "GitHub Actions", "developer tools"],
+    "hashtags": "#ai #aiagents #automation #aicoding",
+    "topics": [
+      "Run Your Agent Headless from a Script",
+      "Get JSON Results from a Headless Run",
+      "Get a Ping When Your Agent Finishes",
+      "Resume a Finished Agent Run by ID",
+      "Put a Dollar Cap on Unattended Runs",
+      "Schedule a Nightly Agent with Cron",
+      "Turn a Labeled Issue into a Draft PR",
+      "Have an Agent Answer PR Comments",
+      "Queue a Backlog for Overnight Agents",
+      "Build a Morning Report of Agent Runs"
+    ]
   }
 ]

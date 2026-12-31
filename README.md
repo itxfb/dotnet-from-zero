@@ -213,6 +213,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `smallpr-day06` | Ship a Big Feature as Stacked PRs | 30.2 s |
 | `smallpr-day07` | Rebase a Whole PR Stack in One Command | 33.7 s |
 | `smallpr-day08` | Route Risky Files to Human Reviewers | 34.8 s |
+| `smallpr-day09` | Flag AI PRs That Weaken Tests | 31.3 s |
 
 ## Make the next lesson (Day 4)
 

@@ -1,0 +1,38 @@
+{
+  "id": "smallpr-day09",
+  "series": "REVIEWABLE PRS",
+  "day": 9,
+  "title": "Flag AI PRs That Weaken Tests",
+  "next": {
+    "day": 10,
+    "title": "Auto-Merge Only Low-Risk PRs"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 139},
+  "pronounce": {"PR": "P R", "PRs": "P Rs", "GitHub": "git hub"},
+  "keywords": {"workflow": "csharp", "test": "dotnet", "tests": "dotnet", "asserts": "api", "skips": "api", "PR": "api", "PRs": "api", "required": "csharp", "human": "csharp"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.22, "sceneGap": 0.34, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "AI can pass tests by gutting them.", "cues": {"hookW": "AI"}}
+    ]},
+    {"id": "code", "holdAfter": 0.4, "lines": [
+      {"id": "file", "text": "Add this GitHub workflow.", "cues": {"fileW": "Add"}},
+      {"id": "fetch", "text": "Check out the full history.", "cues": {"fetchW": "Check"}},
+      {"id": "diff", "text": "Diff only the test files.", "cues": {"diffW": "Diff"}},
+      {"id": "grep", "text": "Search for removed asserts and new skips.", "cues": {"grepW": "Search", "assertW": "removed", "skipW": "new"}},
+      {"id": "fail", "text": "The exclamation mark makes any match fail.", "cues": {"failW": "exclamation"}},
+      {"id": "run", "text": "Now that PR goes red and shows the lines.", "cues": {"runW": "Now", "redW": "red"}},
+      {"id": "rule", "text": "To block merging, make it a required check.", "cues": {"ruleW": "block", "reqW": "required"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "A changed test needs a human's yes.", "cues": {"tkW": "changed", "humanW": "human's"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Deleted asserts or skipped tests: which have you seen? Comment!", "cues": {"qW": "Deleted"}},
+      {"id": "bye", "text": "Follow for Day 10: Auto-Merge Only Low-Risk PRs!", "cues": {"end": "Follow", "plug": "Auto-Merge"}}
+    ]}
+  ]
+}

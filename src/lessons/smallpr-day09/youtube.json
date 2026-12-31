@@ -1,0 +1,6 @@
+{
+  "title": "AI Weakening Tests? Flag That Pull Request With GitHub Actions",
+  "description": "A green build means little if the AI got there by gutting your tests.\n\n✅ Copy a small GitHub Actions workflow that checks C# test files\n✅ Fail the check on removed Assert lines and newly added skips\n✅ Make it a required check to block merging\n\nThe log and ruleset view on screen are simplified examples.\n\nDay 9 of Reviewable AI PRs. Next: Auto-Merge Only Low-Risk PRs.\nFollow for a new short every day!\n\n#shorts #aicoding #githubactions #codereview #unittesting #github #dotnet #programming",
+  "tags": ["ai weakening tests", "ai deletes tests", "github actions tutorial", "review ai generated code", "ai pull request review", "detect skipped tests", "xunit skip test", "protect unit tests from ai", "github required status checks", "ai coding agent tests", "code review for beginners", "git diff test files"],
+  "comment": "Deleted asserts or skipped tests: which have you seen? Extra tip: the AI can edit this workflow too, so give .github/ a code owner and require their review (Day 8). The check only spots changed Assert. lines and new Skip = settings, so still read test diffs."
+}

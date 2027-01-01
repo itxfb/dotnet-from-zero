@@ -2236,5 +2236,20 @@
     },
     "playlist": "UExVUnF2WVdCV3F5US5GNjNDRDREMDQxOThCMDQ2",
     "comment": "UgyuVl-7MdHWzKEwgKR4AaABAg"
+  },
+  "overnight-day01": {
+    "videoId": "8kWoBo1FB5A",
+    "date": "2027-01-01",
+    "channel": "Adventure of Career",
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "selfDeclaredMadeForKids": false
+    },
+    "playlist": "UExGbDZDSGZPYzQ5NC41NkI0NEY2RDEwNTU3Q0M2",
+    "comment": "UgzDahQsxVogwko5Tzh4AaABAg"
   }
 }

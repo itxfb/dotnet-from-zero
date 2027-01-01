@@ -1,0 +1,38 @@
+{
+  "id": "overnight-day01",
+  "series": "OVERNIGHT AGENTS",
+  "day": 1,
+  "title": "Run Your Agent Headless from a Script",
+  "next": {
+    "day": 2,
+    "title": "Get JSON Results from a Headless Run"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 141},
+  "pronounce": {"agent.sh": "agent dot S H", "-p": "dash P", "JSON": "jason"},
+  "keywords": {"script": "csharp", "report": "csharp", "-p": "api", "edit": "dotnet", "tests": "dotnet", "agent.sh": "csharp", "JSON": "api"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.22, "sceneGap": 0.34, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Your AI agent can work without you.", "cues": {"hookW": "without"}},
+      {"id": "series", "text": "In Overnight Agents, we start with one script.", "cues": {"seriesW": "Overnight"}}
+    ]},
+    {"id": "code", "holdAfter": 0.4, "lines": [
+      {"id": "file", "text": "Save this as agent.sh.", "cues": {"fileW": "Save"}},
+      {"id": "p", "text": "The -p flag runs your task with no chat, then exits.", "cues": {"pW": "-p", "exitW": "exits"}},
+      {"id": "edit", "text": "This mode lets it edit files.", "cues": {"editW": "mode"}},
+      {"id": "test", "text": "This line lets it run your tests.", "cues": {"testW": "line"}},
+      {"id": "out", "text": "And its answer goes into a report.", "cues": {"outW": "answer"}},
+      {"id": "run", "text": "Run it, walk away, and read the report later.", "cues": {"runW": "Run", "readW": "read"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "No chat window. Just a task and a report.", "cues": {"tkW": "No", "justW": "Just"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Tests or docs: which would you hand off first? Comment!", "cues": {"qW": "Tests"}},
+      {"id": "bye", "text": "Follow for Day 2: JSON results!", "cues": {"end": "Follow", "plug": "Day"}}
+    ]}
+  ]
+}

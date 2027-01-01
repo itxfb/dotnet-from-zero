@@ -1,0 +1,6 @@
+{
+  "title": "Claude Code Headless Mode: Your Agent Works Without You",
+  "description": "Your AI coding agent doesn't need you watching the chat.\n\n✅ Run Claude Code headless from a small bash script with -p\n✅ Let it edit files and run your tests without stopping to ask\n✅ Save its final answer to report.txt and read it later\n\nYou need Claude Code installed and signed in. Swap npm test for your own test command.\n\nDay 1 of Overnight Agents. Next: Day 2, Get JSON Results from a Headless Run.\nFollow for a new short every day!\n\n#shorts #claudecode #aiagents #aicoding #automation #coding #ai",
+  "tags": ["claude code headless mode", "claude -p", "claude code script", "run ai agent unattended", "claude code automation", "ai coding agent", "ai agents tutorial", "claude code tutorial", "claude code permissions", "background coding agent", "overnight agents", "ai coding for beginners"],
+  "comment": "Tests or docs: which would you hand off first? Extra tip: commit your work before the run, so git diff shows what the agent changed in your tracked files."
+}

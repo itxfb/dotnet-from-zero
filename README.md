@@ -215,6 +215,7 @@ Shots (`src/engine/direction.tsx`): `hero` (big, centred), `teach` (bottom-left,
 | `smallpr-day08` | Route Risky Files to Human Reviewers | 34.8 s |
 | `smallpr-day09` | Flag AI PRs That Weaken Tests | 31.3 s |
 | `smallpr-day10` | Auto-Merge Only Low-Risk PRs | 33.9 s |
+| `overnight-day01` | Run Your Agent Headless from a Script | 32.8 s |
 
 ## Make the next lesson (Day 4)
 

@@ -1,0 +1,38 @@
+{
+  "id": "overnight-day02",
+  "series": "OVERNIGHT AGENTS",
+  "day": 2,
+  "title": "Get JSON Results from a Headless Run",
+  "next": {
+    "day": 3,
+    "title": "Get a Ping When Your Agent Finishes"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 142},
+  "pronounce": {"agent.sh": "agent dot S H", "run.json": "run dot jason", "JSON": "jason", "--output-format": "output format", "jq": "J Q", "is_error": "is error"},
+  "keywords": {"script": "csharp", "agent.sh": "csharp", "run.json": "csharp", "JSON": "api", "--output-format": "api", "jq": "dotnet", "is_error": "dotnet", "result": "dotnet"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.22, "sceneGap": 0.34, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Did your overnight agent run fail?", "cues": {"hookW": "fail"}}
+    ]},
+    {"id": "code", "holdAfter": 0.4, "lines": [
+      {"id": "file", "text": "Open agent.sh from Day 1.", "cues": {"fileW": "Open"}},
+      {"id": "flag", "text": "Set --output-format to JSON, and save it in run.json.", "cues": {"flagW": "--output-format", "saveW": "save"}},
+      {"id": "jq", "text": "Then jq, a small JSON tool, picks two fields.", "cues": {"jqW": "jq"}},
+      {"id": "run", "text": "Run it.", "cues": {"runW": "Run"}},
+      {"id": "err", "text": "If is_error is true, the run hit an error.", "cues": {"errW": "is_error"}},
+      {"id": "res", "text": "And result holds the agent's final answer.", "cues": {"resW": "result"}},
+      {"id": "more", "text": "The JSON also has the cost and session ID.", "cues": {"costW": "cost"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Text is for people. JSON is for scripts.", "cues": {"tkW": "Text", "jsonW": "JSON"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Cost or answer: which would you log first? Comment!", "cues": {"qW": "Cost"}},
+      {"id": "bye", "text": "Follow for Day 3: finish pings!", "cues": {"end": "Follow", "plug": "Day"}}
+    ]}
+  ]
+}

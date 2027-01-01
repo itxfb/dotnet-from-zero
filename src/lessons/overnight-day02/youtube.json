@@ -1,0 +1,6 @@
+{
+  "title": "Claude Code JSON Output: Did Your Agent Run Fail?",
+  "description": "Your overnight agent finished. Did the run hit an error?\n\n✅ Add --output-format json to a headless Claude Code run\n✅ Save the response to run.json\n✅ Use jq to read is_error and result\n\nYou need Claude Code signed in and jq installed. Swap npm test for your own test command.\n\nDay 2 of Overnight Agents. Next: Day 3, Get a Ping When Your Agent Finishes.\nFollow for a new short every day!\n\n#shorts #claudecode #aiagents #aicoding #automation #coding #ai",
+  "tags": ["claude code json output", "claude code output format json", "claude code headless mode", "claude -p json", "parse claude code output", "jq tutorial", "claude code script", "claude code automation", "run ai agent unattended", "ai coding agent", "ai agents tutorial", "overnight agents"],
+  "comment": "Cost or answer: which would you log first? Extra tip: is_error false only means the run itself did not error. Run your tests again yourself before you trust the answer."
+}

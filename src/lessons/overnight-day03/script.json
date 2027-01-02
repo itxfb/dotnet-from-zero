@@ -1,0 +1,38 @@
+{
+  "id": "overnight-day03",
+  "series": "OVERNIGHT AGENTS",
+  "day": 3,
+  "title": "Get a Ping When Your Agent Finishes",
+  "next": {
+    "day": 4,
+    "title": "Resume a Finished Agent Run by ID"
+  },
+  "fps": 30,
+  "targetSeconds": 35,
+  "voice": {"engine": "kokoro", "name": "am_puck", "speed": 1.0, "lang": "en-us"},
+  "music": {"enabled": true, "bpm": 100, "seed": 143},
+  "pronounce": {"agent.sh": "agent dot S H", "ntfy": "notify", "jq": "J Q"},
+  "keywords": {"ping": "csharp", "agent.sh": "csharp", "ntfy": "api", "curl": "api", "jq": "dotnet", "error": "dotnet", "phone": "csharp"},
+  "timing": {"leadIn": 0.2, "sentenceGap": 0.22, "colonGap": 0.28, "lineGap": 0.22, "sceneGap": 0.34, "sceneLead": 0.3, "tail": 0.9},
+  "scenes": [
+    {"id": "hook", "lines": [
+      {"id": "hook", "text": "Stop watching your agent. Get a ping.", "cues": {"hookW": "ping"}}
+    ]},
+    {"id": "code", "holdAfter": 0.8, "lines": [
+      {"id": "app", "text": "In the free ntfy app, subscribe to a hard-to-guess name.", "cues": {"appW": "ntfy", "nameW": "name"}},
+      {"id": "curl", "text": "Then end agent.sh with curl, which sends a web request.", "cues": {"curlW": "curl"}},
+      {"id": "title", "text": "Add a title,", "cues": {"titleW": "title"}},
+      {"id": "err", "text": "use jq to say if the run hit an error,", "cues": {"errW": "jq"}},
+      {"id": "topic", "text": "and send it to your name.", "cues": {"topicW": "send"}},
+      {"id": "run", "text": "Run it and walk away.", "cues": {"runW": "Run"}},
+      {"id": "buzz", "text": "When it finishes, your phone buzzes.", "cues": {"buzzW": "phone"}}
+    ]},
+    {"id": "recap", "lines": [
+      {"id": "tk", "text": "Don't check on the run. Let it ping you.", "cues": {"tkW": "check", "letW": "Let"}}
+    ]},
+    {"id": "outro", "lines": [
+      {"id": "q", "text": "Phone or laptop: where do you want pings? Comment!", "cues": {"qW": "Phone"}},
+      {"id": "bye", "text": "Follow for Day 4: resume a run!", "cues": {"end": "Follow", "plug": "Day"}}
+    ]}
+  ]
+}

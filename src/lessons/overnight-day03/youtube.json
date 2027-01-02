@@ -1,0 +1,6 @@
+{
+  "title": "Claude Code Notifications: Your Phone Buzzes When It's Done",
+  "description": "Stop watching your agent run. Let it ping your phone instead.\n\n✅ Subscribe to a hard-to-guess topic in the free ntfy app\n✅ Add one curl command to the end of your headless agent script\n✅ Use jq to put is_error in the notification\n\nYou need Claude Code signed in, plus jq and curl. Use your own topic name and test command.\n\nDay 3 of Overnight Agents. Next: Day 4, Resume a Finished Agent Run by ID.\nFollow for a new short every day!\n\n#shorts #claudecode #aiagents #aicoding #automation #coding #ai",
+  "tags": ["claude code notifications", "claude code notify when done", "claude code phone notification", "ntfy tutorial", "ntfy curl", "claude code headless mode", "claude code automation", "claude code script", "run ai agent unattended", "ai coding agent", "ai agents tutorial", "overnight agents"],
+  "comment": "Phone or laptop: where do you want pings? Extra tip: anyone who knows your ntfy.sh topic name can read its messages, so use a long random name and keep code and secrets out of the ping."
+}

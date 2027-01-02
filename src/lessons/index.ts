@@ -285,6 +285,8 @@ import {OvernightDay01} from './overnight-day01/OvernightDay01';
 import overnightDay01Timeline from './overnight-day01/timeline.json';
 import {OvernightDay02} from './overnight-day02/OvernightDay02';
 import overnightDay02Timeline from './overnight-day02/timeline.json';
+import {OvernightDay03} from './overnight-day03/OvernightDay03';
+import overnightDay03Timeline from './overnight-day03/timeline.json';
 
 /**
  * Lesson registry. To add a lesson: create src/lessons/dayNN/{script.json, DayNN.tsx},
@@ -437,6 +439,7 @@ export const LESSONS: Lesson[] = [
   lesson('smallpr-day10', smallprDay10Timeline, SmallprDay10),
   lesson('overnight-day01', overnightDay01Timeline, OvernightDay01),
   lesson('overnight-day02', overnightDay02Timeline, OvernightDay02),
+  lesson('overnight-day03', overnightDay03Timeline, OvernightDay03),
 ];
 
 export const lessonVideo = (l: Lesson): React.FC => {
